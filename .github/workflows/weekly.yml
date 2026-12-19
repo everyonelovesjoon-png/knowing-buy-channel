@@ -1,7 +1,5 @@
-name: weekly-episodes
+name: weekly-episodes  # 예약 실행 없음: 주간 제작은 Claude 예약 세션(WEEKLY.md). 여기선 수동 렌더만
 on:
-  schedule:
-    - cron: "0 18 * * 0"   # 매주 월요일 03:00 KST
   workflow_dispatch:
     inputs:
       count:

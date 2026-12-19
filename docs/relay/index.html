@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><title>relay</title>
+<p id="s">영상 전달 준비 중…</p>
+<script>
+// 유튜브 스튜디오 탭(opener)으로 영상 파일을 넘겨주는 중계 페이지. 사람이 볼 일은 없음.
+const v = new URLSearchParams(location.search).get('v');
+const s = document.getElementById('s');
+(async () => {
+  try {
+    if (!/^[\w-]+$/.test(v || '')) throw new Error('bad id');
+    const r = await fetch('https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/' + v + '.mp4');
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const f = new File([await r.blob()], v + '.mp4', { type: 'video/mp4' });
+    window.opener.postMessage({ file: f }, 'https://studio.youtube.com');
+    s.textContent = '전달 완료. 이 창은 닫혀도 됩니다.';
+    setTimeout(() => window.close(), 1500);
+  } catch (e) {
+    window.opener && window.opener.postMessage({ error: String(e.message) }, 'https://studio.youtube.com');
+    s.textContent = '실패: ' + e.message;
+  }
+})();
+</script>

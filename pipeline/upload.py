@@ -1,4 +1,4 @@
-"""완성 영상을 유튜브에 '비공개'로 올린다. 공개 전환은 사람이 스튜디오 앱에서.
+"""(예비) API 업로드. 기본 업로드는 크롬 스튜디오 방식(WEEKLY.md). 완성 영상을 유튜브에 '비공개'로 올린다. 공개 전환은 사람이 스튜디오 앱에서.
 
 필요: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (GitHub Secrets)
 참고: 감사(audit)를 받지 않은 API 프로젝트로 올린 영상은 비공개로 고정될 수 있음.
@@ -8,14 +8,12 @@ import os
 import sys
 from pathlib import Path
 
-from google.oauth2.credentials import Credentials
-from googleapiclient.discovery import build
-from googleapiclient.http import MediaFileUpload
-
 from . import style
 
 
 def client():
+    from google.oauth2.credentials import Credentials
+    from googleapiclient.discovery import build
     creds = Credentials(
         None, refresh_token=os.environ["YT_REFRESH_TOKEN"],
         client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
@@ -41,6 +39,7 @@ def description(data):
 
 
 def upload(ep: Path):
+    from googleapiclient.http import MediaFileUpload
     data = json.loads((ep / "script.json").read_text())
     yt = client()
     out = {}
