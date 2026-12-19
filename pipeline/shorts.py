@@ -27,8 +27,11 @@ def background(scene, work, i):
     if images.available() and scene.get("image_prompt"):
         images.generate(scene["image_prompt"], src)
     if src.exists():
-        im = Image.open(src).convert("RGB").resize((W, int(W * 1536 / 1024)))
-        canvas.paste(im, (0, 150))
+        # 화면 전체를 채우도록 높이에 맞춰 키우고 좌우를 잘라 냄(cover)
+        im = Image.open(src).convert("RGB")
+        nw = round(im.width * H / im.height)
+        im = im.resize((nw, H)).crop(((nw - W) // 2, 0, (nw - W) // 2 + W, H))
+        canvas.paste(im, (0, 0))
     out = work / f"bg{i:02d}.png"
     canvas.save(out)
     return out
