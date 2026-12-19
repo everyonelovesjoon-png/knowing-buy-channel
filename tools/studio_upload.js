@@ -5,7 +5,7 @@
 // 2) __ytStatus(): 진행 상태 확인.
 window.__yt = window.__yt || {};
 window.__ytInject = (file) => {
-  const input = document.querySelector('input[type=file]');
+  const input = (document.querySelector('ytcp-uploads-dialog input[type=file]') || document.querySelector('input[type=file]'));
   if (!input) return 'no file input: 먼저 만들기 > 동영상 업로드 창을 여세요';
   const dt = new DataTransfer();
   dt.items.add(file);
