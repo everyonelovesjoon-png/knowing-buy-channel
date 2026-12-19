@@ -185,5 +185,5 @@ data = {
     ],
 }
 
-Path(__file__).with_name("script.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
-print("script.json 생성")
+Path(__file__).with_name("script_long.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
+print("script_long.json 생성")

@@ -1,4 +1,4 @@
-"""주제 -> 자료 조사(웹 검색) -> 대본·장면 SVG(script.json) 자동 생성.
+"""주제 -> 자료 조사(웹 검색) -> 쇼츠 대본·장면 이미지 지시문(script.json) 자동 생성.
 
 사용: python -m pipeline.script_gen "패딩 필파워는 무엇을 재는 숫자일까" episodes/002-padding
 필요: ANTHROPIC_API_KEY (GitHub Secrets)
@@ -18,9 +18,9 @@ client = anthropic.Anthropic()
 
 
 class Scene(BaseModel):
+    big: str
+    image_prompt: str
     narration: List[str]
-    svg_body: str
-    shorts: bool
 
 
 class Source(BaseModel):
@@ -30,8 +30,6 @@ class Source(BaseModel):
 
 class Episode(BaseModel):
     title: str
-    shorts_hook: str
-    shorts_cta: str
     tags: List[str]
     criteria: List[str]
     product_keyword: str
@@ -57,19 +55,15 @@ RESEARCH_PROMPT = """유튜브 채널 '알고 사는 물건'의 다음 편 자�
 규칙: 모든 주장에 출처 URL을 붙이세요. 출처를 두 곳 이상에서 확인하지 못한 주장은 '미확인'으로 표시하세요.
 건강·의료 효능 주장은 다루지 마세요. 결과는 항목별 메모로 정리하세요."""
 
-SCRIPT_PROMPT = """아래 조사 메모만 근거로 6~9분 분량 영상 대본을 만드세요. '미확인' 주장은 쓰지 마세요.
+SCRIPT_PROMPT = """아래 조사 메모만 근거로 40~50초짜리 유튜브 쇼츠 대본을 만드세요. '미확인' 주장은 쓰지 마세요.
 
-[구성] 훅(누구나 겪는 의문) → 원리·역사 → 반전·인사이트 → 고르는 기준 2~3개 → 마무리.
-- 첫 장면 narration 마지막 문장과 마지막 장면 narration 마지막 문장은 정확히 이 문장: "{disclosure}"
-- 마지막 장면은 "기준을 통과한 제품은 설명란에 정리해 두었습니다"로 연결. 특정 제품을 칭찬하거나 써 본 척하지 말 것.
-- 장면 8~12개, 장면당 narration 1~4문장, 문장은 짧은 구어체(한 문장 60자 이내).
-- 반전 장면 하나만 shorts=true.
-
-[svg_body] 각 장면 그림을 SVG 요소들로만 작성(바깥 <svg> 태그 제외, 캔버스 1920x1080, 배경은 자동).
-- 글꼴은 자동 적용. 색은 잉크 {ink}, 보조 {muted}, 뜨거움·강조 {hot}, 차가움 {cold}, 선 {line}만 사용.
-- 상단 y=200 근처에 장면 제목 text(68px, bold, text-anchor=middle, x=960) 하나.
-- 도식(단면도, 화살표, 비교 막대, 타임라인, 카드)으로 원리를 보여 줄 것. 사진처럼 그리지 말 것. 실존 인물 얼굴 금지.
-- 모든 요소는 y 200~1000, x 120~1800 안. 글자는 32px 이상.
+[구성] 장면 5~6개: 훅(누구나 겪는 의문) → 원리 → 반전·인사이트 → 고르는 기준 → 마무리.
+- 마지막 장면 narration은 정확히 이 두 문장: "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요." / "{disclosure}"
+- 특정 제품을 칭찬하거나 써 본 척하지 말 것.
+- narration: 장면당 1~2문장, 짧은 구어체(한 문장 40자 이내), 전체 합계 220자 이내.
+- big: 장면 핵심을 12자 이내로(화면 상단 큰 글자).
+- image_prompt: 장면 일러스트를 영어로 묘사(사물·구도·색감). 글자·숫자·로고·브랜드·실존 인물 얼굴 금지. 원리를 보여 주는 단면·비유 장면 권장.
+- title: 40자 이내, 끝에 #Shorts.
 
 [기타] criteria: 고르는 기준(짧게). product_keyword: 쿠팡에서 검색할 한국어 상품 키워드 하나.
 sources: 대본에 쓴 주장과 출처 URL.
@@ -103,8 +97,7 @@ def write_script(topic: str, notes: str) -> Episode:
         model=MODEL, max_tokens=64000,
         output_config={"effort": "high"},
         messages=[{"role": "user", "content": SCRIPT_PROMPT.format(
-            disclosure=style.DISCLOSURE_SPOKEN, ink=style.INK, muted=style.MUTED,
-            hot=style.HOT, cold=style.COLD, line=style.LINE, notes=notes)}],
+            disclosure=style.DISCLOSURE_SPOKEN_SHORT, notes=notes)}],
         output_format=Episode,
     )
     if resp.stop_reason == "refusal":
@@ -137,9 +130,9 @@ def generate(topic: str, ep_dir: Path):
     ep = write_script(topic, notes)
     data = {
         "id": ep_dir.name, "topic": topic, "title": ep.title,
-        "shorts_hook": ep.shorts_hook, "shorts_cta": ep.shorts_cta, "tags": ep.tags,
+        "cta": "프로필 링크에서 제품 보기", "tags": ep.tags,
         "criteria": ep.criteria,
-        "scenes": [{"svg": style.svg(s.svg_body), "narration": s.narration, "shorts": s.shorts} for s in ep.scenes],
+        "scenes": [s.model_dump() for s in ep.scenes],
         "sources": [s.model_dump() for s in ep.sources],
         "products": pick_products(ep),
     }

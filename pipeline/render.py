@@ -29,8 +29,8 @@ def font(size):
     raise RuntimeError("Noto Sans CJK 글꼴이 필요합니다 (apt install fonts-noto-cjk)")
 
 
-async def tts(text, out):
-    await edge_tts.Communicate(text, style.VOICE, rate="+5%").save(str(out))
+async def tts(text, out, rate="+5%"):
+    await edge_tts.Communicate(text, style.VOICE, rate=rate).save(str(out))
 
 
 def duration(path):

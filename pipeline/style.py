@@ -15,6 +15,7 @@ VOICE = "ko-KR-InJoonNeural"
 # 공정위 추천·보증 심사지침: 영상 화면에 상시 표시, '광고' 명시, 같은 언어
 DISCLOSURE = "광고 · 쿠팡 파트너스 활동으로 판매 수익을 배분받습니다"
 DISCLOSURE_SPOKEN = "이 영상은 쿠팡 파트너스 활동으로 판매 수익을 배분받는 광고를 포함합니다."
+DISCLOSURE_SPOKEN_SHORT = "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
 DESCRIPTION_FIRST_LINE = (
     "[광고] 이 영상은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
 )

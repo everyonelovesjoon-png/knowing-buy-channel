@@ -26,7 +26,7 @@ def client():
 
 
 def description(data):
-    lines = [style.DESCRIPTION_FIRST_LINE, ""]
+    lines = [style.DESCRIPTION_FIRST_LINE, "제품 정리: 채널 프로필 링크", ""]
     if data.get("products"):
         lines.append("▼ 영상 속 기준을 통과한 제품")
         lines += [f"- {p['name']}\n  {p['url']}" for p in data["products"]]
@@ -44,10 +44,7 @@ def upload(ep: Path):
     data = json.loads((ep / "script.json").read_text())
     yt = client()
     out = {}
-    for kind, file, title in [
-        ("long", "final.mp4", f"[광고] {data['title']}"),
-        ("short", "shorts.mp4", f"[광고] {data['shorts_hook']} #Shorts"),
-    ]:
+    for kind, file, title in [("short", "short.mp4", f"[광고] {data['title']}")]:
         if not (ep / file).exists():
             continue
         body = {
@@ -63,9 +60,6 @@ def upload(ep: Path):
             _, resp = req.next_chunk()
         vid = resp["id"]
         out[kind] = f"https://studio.youtube.com/video/{vid}/edit"
-        if kind == "long" and (ep / "final.srt").exists():
-            yt.captions().insert(part="snippet", body={"snippet": {"videoId": vid, "language": "ko", "name": "한국어"}},
-                                 media_body=MediaFileUpload(str(ep / "final.srt"))).execute()
     (ep / "uploaded.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     return out
 
