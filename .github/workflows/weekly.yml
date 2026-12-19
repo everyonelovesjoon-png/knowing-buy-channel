@@ -1,0 +1,46 @@
+name: weekly-episodes
+on:
+  schedule:
+    - cron: "0 18 * * 0"   # 매주 월요일 03:00 KST
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "이번에 만들 편 수"
+        default: "1"
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-noto-cjk
+      - run: pip install -q -r requirements.txt
+      - name: 조사·대본·렌더·비공개 업로드
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+          EPISODES_PER_RUN: ${{ github.event.inputs.count || '3' }}
+        run: python -m pipeline.run_weekly
+      - name: 대본·출처 기록 저장
+        if: always()
+        run: |
+          git config user.name "episode-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add topics episodes
+          git commit -m "주간 제작 기록 $(date +%F)" || true
+          git push
+      - name: 영상 파일 보관(7일)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos
+          path: episodes/*/*.mp4
+          retention-days: 7
