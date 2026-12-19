@@ -3,3 +3,5 @@ episodes/*/*.mp4
 episodes/*/*.mp3
 __pycache__/
 episodes/*/build_shorts/
+episodes/*/build_shorts_old/
+episodes/*/images_v2/
