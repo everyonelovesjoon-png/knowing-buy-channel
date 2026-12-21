@@ -1,18 +1,114 @@
 [
  {
-  "id": "001-tumbler",
-  "title": "[광고] 텀블러가 커피를 금방 식히는 이유 #Shorts",
-  "description": "[광고] 이 영상은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n제품 정리: 채널 프로필 링크\n\n▼ 고르는 기준\n1. 뚜껑까지 단열(이중 구조·단열재)\n2. 좁은 입구\n3. 넉넉한 용량\n\n▼ 참고 자료\n- 1892년 제임스 듀어 발명, 특허 미출원: https://en.wikipedia.org/wiki/Vacuum_flask\n- 1904년 부르거·아셴브레너가 테르모스 설립: https://www.explainthatstuff.com/vacuumflasks.html\n- 열 전달 대부분은 진공이 없는 목·입구에서 발생: https://en.wikipedia.org/wiki/Vacuum_flask\n- 열은 대부분 마개로 빠져나가며 좁은 목이 손실을 줄임: https://www.explainthatstuff.com/vacuumflasks.html\n- 진공은 전도·대류를, 은도금 벽면은 복사를 줄임: https://en.wikipedia.org/wiki/Vacuum_flask",
+  "id": "002-towel",
+  "title": "[광고] 수건이 물을 안 먹는 이유 #Shorts",
+  "description": "[광고] 이 영상은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n제품 정리: 채널 프로필 링크\n\n▼ 고르는 기준\n1. 섬유유연제·향 무첨가 세제\n2. 수건만 따로 세탁\n3. 끝까지 완전히 건조\n\n▼ 참고 자료\n- 섬유유연제는 섬유 표면을 코팅하고 흡수성을 떨어뜨림: https://en.wikipedia.org/wiki/Fabric_softener\n- 유연제 잔여물이 쌓여 물을 밀어내는 막을 만듦, 수건 따로 세탁·완전 건조 권장: https://www.aol.com/articles/fabric-softener-ruins-towels-faster-160000327.html",
   "tags": [
-   "텀블러",
-   "보온병",
-   "생활과학",
-   "텀블러추천"
+   "수건",
+   "섬유유연제",
+   "빨래",
+   "생활과학"
   ],
-  "publish_at_kst": "2026-12-20 19:00",
+  "publish_at_kst": "2026-12-22 19:00",
   "made_for_kids": false,
   "paid_promotion": true,
-  "video_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/001-tumbler.mp4",
-  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=001-tumbler"
+  "video_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/002-towel.mp4",
+  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=002-towel"
+ },
+ {
+  "id": "003-humidifier",
+  "title": "[광고] 가습기 켜면 생기는 하얀 가루의 정체 #Shorts",
+  "description": "[광고] 이 영상은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n제품 정리: 채널 프로필 링크\n\n▼ 고르는 기준\n1. 가루가 싫으면 가열식·기화식\n2. 초음파식이면 증류수 사용\n3. 매일 비우고 자주 세척하기 쉬운 구조\n\n▼ 참고 자료\n- 초음파·임펠러식은 미네랄을 공기 중으로 퍼뜨림(하얀 가루), 기화식·가열식은 적음, 증류수 권장, 매일 비우고 사흘마다 세척: https://epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers\n- 초음파식은 필터가 없어 미네랄이 하얀 가루로 나옴, 기화식은 필터가 줄임: https://bobvila.com/articles/ultrasonic-vs-evaporative-humidifier",
+  "tags": [
+   "가습기",
+   "초음파가습기",
+   "가열식가습기",
+   "생활과학"
+  ],
+  "publish_at_kst": "2026-12-23 19:00",
+  "made_for_kids": false,
+  "paid_promotion": true,
+  "video_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/003-humidifier.mp4",
+  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=003-humidifier"
+ },
+ {
+  "id": "004-fillpower",
+  "title": "[광고] 필파워 높으면 더 따뜻할까? #Shorts",
+  "description": "[광고] 이 영상은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n제품 정리: 채널 프로필 링크\n\n▼ 고르는 기준\n1. 필파워와 충전량을 함께 확인\n2. 가볍게 들고 다니려면 높은 필파워\n3. 필파워가 같으면 충전량 많은 쪽\n\n▼ 참고 자료\n- 필파워=다운 1온스가 차지하는 부피(in³/oz), 보온은 충전량에도 좌우: https://en.wikipedia.org/wiki/Fill_power\n- 보온은 필파워×충전량, 높은 필파워는 같은 보온에 더 가볍고 잘 압축됨: https://www.burton.com/blogs/the-burton-blog/what-is-down-fill-power",
+  "tags": [
+   "패딩",
+   "필파워",
+   "구스다운",
+   "생활과학"
+  ],
+  "publish_at_kst": "2026-12-24 19:00",
+  "made_for_kids": false,
+  "paid_promotion": true,
+  "video_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/004-fillpower.mp4",
+  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=004-fillpower"
+ },
+ {
+  "id": "005-pan",
+  "title": "[광고] 프라이팬 코팅이 금방 벗겨지는 이유 #Shorts",
+  "description": "[광고] 이 영상은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n제품 정리: 채널 프로필 링크\n\n▼ 고르는 기준\n1. 중불 이하로 쓰기\n2. 나무·실리콘 조리도구\n3. 식기세척기 대신 손 세척\n\n▼ 참고 자료\n- 약 250°C 이상에서 코팅 구조 변화, 빈 팬 고열·금속 도구·식기세척기가 수명 단축: https://misen.com/blogs/news/why-do-nonstick-pans-go-bad\n- 고열·식기세척기·금속 도구·연마 세척이 코팅 마모 원인, 중불 이하 권장: https://madeincookware.com/blogs/when-to-throw-away-non-stick-pans",
+  "tags": [
+   "프라이팬",
+   "코팅팬",
+   "주방",
+   "생활과학"
+  ],
+  "publish_at_kst": "2026-12-25 19:00",
+  "made_for_kids": false,
+  "paid_promotion": true,
+  "video_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/005-pan.mp4",
+  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=005-pan"
+ },
+ {
+  "id": "006-toothbrush",
+  "title": "[광고] 칫솔을 3개월마다 바꾸라는 이유 #Shorts",
+  "description": "[광고] 이 영상은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n제품 정리: 채널 프로필 링크\n\n▼ 고르는 기준\n1. 부드러운 모\n2. 모가 벌어지면 바로 교체\n3. 3~4개월 교체용 묶음\n\n▼ 참고 자료\n- 3~4개월마다 교체, 모가 닳으면 효과 감소, 부드러운 모 권장: https://www.ada.org/resources/ada-library/oral-health-topics/toothbrushes\n- ADA 권고 3~4개월 교체, 닳은 모는 덜 닦임: https://health.clevelandclinic.org/how-often-should-you-change-your-toothbrush",
+  "tags": [
+   "칫솔",
+   "칫솔교체",
+   "양치",
+   "생활과학"
+  ],
+  "publish_at_kst": "2026-12-26 19:00",
+  "made_for_kids": false,
+  "paid_promotion": true,
+  "video_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/006-toothbrush.mp4",
+  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=006-toothbrush"
+ },
+ {
+  "id": "007-zipper",
+  "title": "[광고] 지퍼에 YKK가 유독 많은 이유 #Shorts",
+  "description": "[광고] 이 영상은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n제품 정리: 채널 프로필 링크\n\n▼ 고르는 기준\n1. 지퍼 제조사 표기 확인\n2. 끝까지 걸림 없이 열리고 닫히는지\n3. 자주 여닫으면 튼튼한 지퍼\n\n▼ 참고 자료\n- 저드슨 1893년 클래스프 로커(신발용), 선드백 1913년 개량, YKK: https://en.wikipedia.org/wiki/Zipper\n- 저드슨 1893년 부츠 끈 대체, 1913년 선드백 개량: https://lemelson.mit.edu/resources/whitcomb-judson\n- YKK 소재·장비 자체 개발, 세계 시장 금액 기준 약 40%: https://qz.com/1578410/a-brief-history-of-the-humble-zipper-from-levis-to-ykk",
+  "tags": [
+   "지퍼",
+   "YKK",
+   "가방",
+   "생활역사"
+  ],
+  "publish_at_kst": "2026-12-27 19:00",
+  "made_for_kids": false,
+  "paid_promotion": true,
+  "video_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/007-zipper.mp4",
+  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=007-zipper"
+ },
+ {
+  "id": "008-anc",
+  "title": "[광고] 노이즈캔슬링이 소리를 지우는 원리 #Shorts",
+  "description": "[광고] 이 영상은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n제품 정리: 채널 프로필 링크\n\n▼ 고르는 기준\n1. 노이즈캔슬링(ANC) 지원\n2. 크기별 이어팁으로 밀착\n3. 오래 껴도 편한 착용감\n\n▼ 참고 자료\n- ANC는 반대 위상 소리로 상쇄, 저주파에 효과적, 고주파는 차음이 유리: https://en.wikipedia.org/wiki/Noise_canceling\n- 마이크로 소음 측정 후 반전 신호 재생, 낮고 꾸준한 소리에 강함, 이어팁 밀착이 차음: https://explainthatstuff.com/noisecancellingheadphones.html",
+  "tags": [
+   "노이즈캔슬링",
+   "무선이어폰",
+   "ANC",
+   "생활과학"
+  ],
+  "publish_at_kst": "2026-12-28 19:00",
+  "made_for_kids": false,
+  "paid_promotion": true,
+  "video_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/008-anc.mp4",
+  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=008-anc"
  }
 ]

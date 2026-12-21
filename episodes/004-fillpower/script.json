@@ -1,0 +1,60 @@
+{
+ "id": "004-fillpower",
+ "title": "필파워 높으면 더 따뜻할까? #Shorts",
+ "cta": "프로필 링크에서 제품 보기",
+ "tags": [
+  "패딩",
+  "필파워",
+  "구스다운",
+  "생활과학"
+ ],
+ "criteria": [
+  "필파워와 충전량을 함께 확인",
+  "가볍게 들고 다니려면 높은 필파워",
+  "필파워가 같으면 충전량 많은 쪽"
+ ],
+ "product_keyword": "구스다운 패딩",
+ "scenes": [
+  {
+   "big": "800이 더 따뜻할까",
+   "image_prompt": "Two puffy down jackets hanging side by side, one slimmer and one bulkier, cool winter light, editorial product style",
+   "narration": [
+    "필파워 800 패딩, 600보다 무조건 따뜻할까요?"
+   ]
+  },
+  {
+   "big": "필파워는 부푸는 힘",
+   "image_prompt": "A clear acrylic measuring cylinder filled with fluffy white down clusters being gently pressed by a disc, showing loft, scientific lab style",
+   "narration": [
+    "필파워는 다운 1온스가 부풀어 차지하는 부피예요."
+   ]
+  },
+  {
+   "big": "양도 같이 봐야",
+   "image_prompt": "A balance scale weighing two piles of down: a small fluffy pile and a larger pile, both producing equal warm orange glow",
+   "narration": [
+    "따뜻함은 넣은 양, 충전량까지 같이 봐야 해요.",
+    "필파워가 높으면 같은 보온에 더 가볍습니다."
+   ]
+  },
+  {
+   "big": "기준 통과 제품은?",
+   "image_prompt": "An unbranded lightweight down jacket neatly folded next to its tiny stuff sack on a light wooden shelf, warm light",
+   "narration": [
+    "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+    "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+   ]
+  }
+ ],
+ "products": [],
+ "sources": [
+  {
+   "claim": "필파워=다운 1온스가 차지하는 부피(in³/oz), 보온은 충전량에도 좌우",
+   "url": "https://en.wikipedia.org/wiki/Fill_power"
+  },
+  {
+   "claim": "보온은 필파워×충전량, 높은 필파워는 같은 보온에 더 가볍고 잘 압축됨",
+   "url": "https://www.burton.com/blogs/the-burton-blog/what-is-down-fill-power"
+  }
+ ]
+}

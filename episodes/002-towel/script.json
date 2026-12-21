@@ -1,0 +1,60 @@
+{
+ "id": "002-towel",
+ "title": "수건이 물을 안 먹는 이유 #Shorts",
+ "cta": "프로필 링크에서 제품 보기",
+ "tags": [
+  "수건",
+  "섬유유연제",
+  "빨래",
+  "생활과학"
+ ],
+ "criteria": [
+  "섬유유연제·향 무첨가 세제",
+  "수건만 따로 세탁",
+  "끝까지 완전히 건조"
+ ],
+ "product_keyword": "유연제 무첨가 세탁세제",
+ "scenes": [
+  {
+   "big": "수건이 물을 안 먹는다",
+   "image_prompt": "A fluffy white bath towel failing to absorb water: water droplets beading and rolling off its surface after a shower, steamy bathroom mood",
+   "narration": [
+    "샤워하고 닦아도 물기가 그대로인 수건 있죠?"
+   ]
+  },
+  {
+   "big": "범인은 섬유유연제",
+   "image_prompt": "Extreme macro cutaway of cotton towel loops being coated by a thin glossy waxy film from a pouring softener, water droplets beading on the coated fibers",
+   "narration": [
+    "섬유유연제는 실 표면을 막으로 코팅해요.",
+    "그 막이 쌓이면 물을 덜 빨아들입니다."
+   ]
+  },
+  {
+   "big": "고를 땐 이 3가지",
+   "image_prompt": "A neat stack of clean fluffy towels beside an unbranded plain detergent bottle and a towel drying fully on a rack in sunlight",
+   "narration": [
+    "수건은 유연제 없는 세제로 따로 빨고, 끝까지 말리세요."
+   ]
+  },
+  {
+   "big": "기준 통과 제품은?",
+   "image_prompt": "Soft folded towels in warm neutral colors on a light wooden shelf, warm morning light, minimal composition",
+   "narration": [
+    "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+    "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+   ]
+  }
+ ],
+ "products": [],
+ "sources": [
+  {
+   "claim": "섬유유연제는 섬유 표면을 코팅하고 흡수성을 떨어뜨림",
+   "url": "https://en.wikipedia.org/wiki/Fabric_softener"
+  },
+  {
+   "claim": "유연제 잔여물이 쌓여 물을 밀어내는 막을 만듦, 수건 따로 세탁·완전 건조 권장",
+   "url": "https://www.aol.com/articles/fabric-softener-ruins-towels-faster-160000327.html"
+  }
+ ]
+}

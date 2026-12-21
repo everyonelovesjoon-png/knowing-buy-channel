@@ -1,0 +1,60 @@
+{
+ "id": "006-toothbrush",
+ "title": "칫솔을 3개월마다 바꾸라는 이유 #Shorts",
+ "cta": "프로필 링크에서 제품 보기",
+ "tags": [
+  "칫솔",
+  "칫솔교체",
+  "양치",
+  "생활과학"
+ ],
+ "criteria": [
+  "부드러운 모",
+  "모가 벌어지면 바로 교체",
+  "3~4개월 교체용 묶음"
+ ],
+ "product_keyword": "부드러운모 칫솔",
+ "scenes": [
+  {
+   "big": "멀쩡해 보이는데?",
+   "image_prompt": "A toothbrush in a cup by a bathroom sink, bristles slightly splayed outward, morning light",
+   "narration": [
+    "칫솔, 멀쩡해 보여도 바꿀 때가 있어요."
+   ]
+  },
+  {
+   "big": "벌어진 모의 함정",
+   "image_prompt": "Macro comparison of new straight toothbrush bristles versus worn splayed bristles, the worn ones missing the gaps between stylized teeth",
+   "narration": [
+    "미국치과협회는 3~4개월마다 교체를 권해요.",
+    "모가 닳으면 닦이는 힘이 떨어지거든요."
+   ]
+  },
+  {
+   "big": "고를 땐 이 3가지",
+   "image_prompt": "A row of unbranded soft-bristle toothbrushes in pastel colors with a small calendar-like ring of four segments behind them, no numbers",
+   "narration": [
+    "부드러운 모로 고르고, 모가 벌어지면 바로 바꾸세요."
+   ]
+  },
+  {
+   "big": "기준 통과 제품은?",
+   "image_prompt": "A neat bundle of unbranded soft toothbrushes on a light wooden bathroom shelf, warm morning light",
+   "narration": [
+    "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+    "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+   ]
+  }
+ ],
+ "products": [],
+ "sources": [
+  {
+   "claim": "3~4개월마다 교체, 모가 닳으면 효과 감소, 부드러운 모 권장",
+   "url": "https://www.ada.org/resources/ada-library/oral-health-topics/toothbrushes"
+  },
+  {
+   "claim": "ADA 권고 3~4개월 교체, 닳은 모는 덜 닦임",
+   "url": "https://health.clevelandclinic.org/how-often-should-you-change-your-toothbrush"
+  }
+ ]
+}
