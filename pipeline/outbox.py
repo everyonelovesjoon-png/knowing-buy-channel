@@ -34,7 +34,7 @@ def export(eps, start=None):
         shutil.copy(ep / "short.mp4", out / f"{eid}.mp4")
         meta = {
             "id": eid,
-            "title": f"[광고] {data['title']}"[:100],
+            "title": data["title"][:100],
             "description": description(data),
             "tags": data.get("tags", []),
             "publish_at_kst": when.strftime("%Y-%m-%d %H:%M"),

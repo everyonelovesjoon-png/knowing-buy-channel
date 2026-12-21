@@ -43,7 +43,7 @@ def upload(ep: Path):
     data = json.loads((ep / "script.json").read_text())
     yt = client()
     out = {}
-    for kind, file, title in [("short", "short.mp4", f"[광고] {data['title']}")]:
+    for kind, file, title in [("short", "short.mp4", data["title"])]:
         if not (ep / file).exists():
             continue
         body = {
