@@ -8,9 +8,10 @@
   "양치",
   "생활과학"
  ],
- "publish_at_kst": "2026-12-26 19:00",
+ "publish_at_kst": "2026-12-27 19:00",
  "made_for_kids": false,
  "paid_promotion": true,
  "video_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/006-toothbrush.mp4",
- "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=006-toothbrush"
+ "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=006-toothbrush",
+ "cover_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/006-toothbrush.jpg"
 }

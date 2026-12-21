@@ -37,7 +37,24 @@ def background(scene, work, i):
     return out
 
 
-def text_layer(big, line, last_cta=None):
+def draw_hook(d, hook, hl):
+    """첫 장면·커버용 훅 제목: 흰 띠 위 굵은 2줄, 핵심 단어만 강조색."""
+    fb = font(108)
+    top = 150
+    d.rectangle([0, top - 30, W, top + len(hook) * 140 + 20], fill=(255, 255, 255, 245))
+    for k, ln in enumerate(hook):
+        x = (W - d.textlength(ln, font=fb)) / 2
+        y = top + k * 140
+        parts = ln.split(hl) if hl and hl in ln else [ln]
+        for j, part in enumerate(parts):
+            d.text((x, y), part, font=fb, fill=style.INK)
+            x += d.textlength(part, font=fb)
+            if j < len(parts) - 1:
+                d.text((x, y), hl, font=fb, fill=style.HOT)
+                x += d.textlength(hl, font=fb)
+
+
+def text_layer(big, line, last_cta=None, hook=None, hl=None):
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     # 상단 대가성 표시 + 채널명
@@ -45,8 +62,10 @@ def text_layer(big, line, last_cta=None):
     tw = d.textlength(style.DISCLOSURE, font=f)
     d.rounded_rectangle([(W - tw) / 2 - 20, 40, (W + tw) / 2 + 20, 92], 12, fill=(31, 42, 46, 235))
     d.text(((W - tw) / 2, 48), style.DISCLOSURE, font=f, fill="white")
-    # 큰 글자(장면 핵심)
-    if big:
+    # 큰 글자(장면 핵심). 훅 제목이 있으면 그것으로 대신함
+    if hook:
+        draw_hook(d, hook, hl)
+    elif big:
         fb = font(84)
         lines = textwrap.wrap(big, 11)
         top = 150
@@ -111,15 +130,29 @@ def render(ep: Path):
             if not a.exists():
                 asyncio.run(tts(line, a, "+18%"))
             lp = work / f"t{i:02d}_{k:02d}.png"
-            text_layer(sc.get("big", ""), line, data.get("cta") if i == last else None).save(lp)
+            text_layer(sc.get("big", ""), line, data.get("cta") if i == last else None,
+                       sc.get("hook"), sc.get("hl")).save(lp)
             layers.append(lp)
             audios.append(a)
         clip = work / f"c{i:02d}.mp4"
         t += scene_clip(bg, layers, audios, clip)
         clips.append(clip)
+    make_cover(ep, data)
     out = ep / "short.mp4"
     concat(clips, out)
     print(f"완성: {out} ({t:.1f}초)")
+    return out
+
+
+def make_cover(ep, data):
+    """쇼츠 커버(썸네일): 첫 장면 배경 + 훅 제목. 업로드 때 '미리보기 이미지'로 올림."""
+    sc = data["scenes"][0]
+    if not sc.get("hook"):
+        return None
+    bg = Image.open(ep / "build_shorts" / "bg00.png").convert("RGBA")
+    bg.alpha_composite(text_layer("", None, None, sc["hook"], sc.get("hl")))
+    out = ep / "cover.jpg"
+    bg.convert("RGB").save(out, quality=92)
     return out
 
 

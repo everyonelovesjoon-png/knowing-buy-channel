@@ -1,60 +1,66 @@
 {
- "id": "005-pan",
- "title": "프라이팬 코팅이 금방 벗겨지는 이유 #Shorts",
- "cta": "프로필 링크에서 제품 보기",
- "tags": [
-  "프라이팬",
-  "코팅팬",
-  "주방",
-  "생활과학"
- ],
- "criteria": [
-  "중불 이하로 쓰기",
-  "나무·실리콘 조리도구",
-  "식기세척기 대신 손 세척"
- ],
- "product_keyword": "실리콘 조리도구 세트",
- "scenes": [
-  {
-   "big": "코팅이 벗겨졌다",
-   "image_prompt": "Close-up of a nonstick frying pan with its dark coating scratched and peeling in patches, kitchen counter background",
-   "narration": [
-    "1년 만에 프라이팬 코팅이 벗겨졌나요?"
-   ]
-  },
-  {
-   "big": "범인은 센 불",
-   "image_prompt": "An empty nonstick pan on a stove with an intense orange glowing flame beneath it, heat shimmer rising, a sense of danger",
-   "narration": [
-    "코팅은 250도를 넘으면 구조가 변하기 시작해요.",
-    "빈 팬을 센 불에 달구는 게 제일 위험합니다."
-   ]
-  },
-  {
-   "big": "쓸 땐 이 3가지",
-   "image_prompt": "A nonstick pan on medium flame with a wooden spatula and a silicone turner beside it, and a sponge with soapy water, calm editorial style",
-   "narration": [
-    "중불 이하, 나무·실리콘 도구, 손 세척을 지키세요."
-   ]
-  },
-  {
-   "big": "기준 통과 제품은?",
-   "image_prompt": "A set of unbranded silicone and wooden kitchen utensils standing in a ceramic holder on a light wooden counter, warm light",
-   "narration": [
-    "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
-    "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-   ]
-  }
- ],
- "products": [],
- "sources": [
-  {
-   "claim": "약 250°C 이상에서 코팅 구조 변화, 빈 팬 고열·금속 도구·식기세척기가 수명 단축",
-   "url": "https://misen.com/blogs/news/why-do-nonstick-pans-go-bad"
-  },
-  {
-   "claim": "고열·식기세척기·금속 도구·연마 세척이 코팅 마모 원인, 중불 이하 권장",
-   "url": "https://madeincookware.com/blogs/when-to-throw-away-non-stick-pans"
-  }
- ]
+  "id": "005-pan",
+  "title": "프라이팬 코팅이 금방 벗겨지는 이유 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "프라이팬",
+    "코팅팬",
+    "주방",
+    "생활과학"
+  ],
+  "criteria": [
+    "중불 이하로 쓰기",
+    "나무·실리콘 조리도구",
+    "식기세척기 대신 손 세척"
+  ],
+  "product_keyword": "실리콘 조리도구 세트",
+  "scenes": [
+    {
+      "big": "코팅이 벗겨졌다",
+      "image_prompt": "Close-up of a nonstick frying pan with its dark coating scratched and peeling in patches, kitchen counter background",
+      "narration": [
+        "프라이팬 코팅이 1년 만에 벗겨졌다면, 이 습관 때문이에요."
+      ],
+      "hook": [
+        "프라이팬 코팅",
+        "이 습관이 망친다"
+      ],
+      "hl": "이 습관",
+      "image_style": "photo"
+    },
+    {
+      "big": "범인은 센 불",
+      "image_prompt": "An empty nonstick pan on a stove with an intense orange glowing flame beneath it, heat shimmer rising, a sense of danger",
+      "narration": [
+        "코팅은 250도를 넘으면 구조가 변하기 시작해요.",
+        "빈 팬을 센 불에 달구는 게 제일 위험합니다."
+      ]
+    },
+    {
+      "big": "쓸 땐 이 3가지",
+      "image_prompt": "A nonstick pan on medium flame with a wooden spatula and a silicone turner beside it, and a sponge with soapy water, calm editorial style",
+      "narration": [
+        "중불 이하, 나무·실리콘 도구, 손 세척을 지키세요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "A set of unbranded silicone and wooden kitchen utensils standing in a ceramic holder on a light wooden counter, warm light",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "약 250°C 이상에서 코팅 구조 변화, 빈 팬 고열·금속 도구·식기세척기가 수명 단축",
+      "url": "https://misen.com/blogs/news/why-do-nonstick-pans-go-bad"
+    },
+    {
+      "claim": "고열·식기세척기·금속 도구·연마 세척이 코팅 마모 원인, 중불 이하 권장",
+      "url": "https://madeincookware.com/blogs/when-to-throw-away-non-stick-pans"
+    }
+  ]
 }

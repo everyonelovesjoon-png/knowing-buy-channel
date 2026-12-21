@@ -8,9 +8,10 @@
   "주방",
   "생활과학"
  ],
- "publish_at_kst": "2026-12-25 19:00",
+ "publish_at_kst": "2026-12-26 19:00",
  "made_for_kids": false,
  "paid_promotion": true,
  "video_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/005-pan.mp4",
- "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=005-pan"
+ "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=005-pan",
+ "cover_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/005-pan.jpg"
 }

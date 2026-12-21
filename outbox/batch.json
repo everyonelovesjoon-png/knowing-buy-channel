@@ -9,11 +9,12 @@
    "빨래",
    "생활과학"
   ],
-  "publish_at_kst": "2026-12-22 19:00",
+  "publish_at_kst": "2026-12-23 19:00",
   "made_for_kids": false,
   "paid_promotion": true,
   "video_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/002-towel.mp4",
-  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=002-towel"
+  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=002-towel",
+  "cover_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/002-towel.jpg"
  },
  {
   "id": "003-humidifier",
@@ -25,11 +26,12 @@
    "가열식가습기",
    "생활과학"
   ],
-  "publish_at_kst": "2026-12-23 19:00",
+  "publish_at_kst": "2026-12-24 19:00",
   "made_for_kids": false,
   "paid_promotion": true,
   "video_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/003-humidifier.mp4",
-  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=003-humidifier"
+  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=003-humidifier",
+  "cover_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/003-humidifier.jpg"
  },
  {
   "id": "004-fillpower",
@@ -41,11 +43,12 @@
    "구스다운",
    "생활과학"
   ],
-  "publish_at_kst": "2026-12-24 19:00",
+  "publish_at_kst": "2026-12-25 19:00",
   "made_for_kids": false,
   "paid_promotion": true,
   "video_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/004-fillpower.mp4",
-  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=004-fillpower"
+  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=004-fillpower",
+  "cover_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/004-fillpower.jpg"
  },
  {
   "id": "005-pan",
@@ -57,11 +60,12 @@
    "주방",
    "생활과학"
   ],
-  "publish_at_kst": "2026-12-25 19:00",
+  "publish_at_kst": "2026-12-26 19:00",
   "made_for_kids": false,
   "paid_promotion": true,
   "video_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/005-pan.mp4",
-  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=005-pan"
+  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=005-pan",
+  "cover_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/005-pan.jpg"
  },
  {
   "id": "006-toothbrush",
@@ -73,11 +77,12 @@
    "양치",
    "생활과학"
   ],
-  "publish_at_kst": "2026-12-26 19:00",
+  "publish_at_kst": "2026-12-27 19:00",
   "made_for_kids": false,
   "paid_promotion": true,
   "video_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/006-toothbrush.mp4",
-  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=006-toothbrush"
+  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=006-toothbrush",
+  "cover_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/006-toothbrush.jpg"
  },
  {
   "id": "007-zipper",
@@ -89,11 +94,12 @@
    "가방",
    "생활역사"
   ],
-  "publish_at_kst": "2026-12-27 19:00",
+  "publish_at_kst": "2026-12-28 19:00",
   "made_for_kids": false,
   "paid_promotion": true,
   "video_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/007-zipper.mp4",
-  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=007-zipper"
+  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=007-zipper",
+  "cover_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/007-zipper.jpg"
  },
  {
   "id": "008-anc",
@@ -105,10 +111,11 @@
    "ANC",
    "생활과학"
   ],
-  "publish_at_kst": "2026-12-28 19:00",
+  "publish_at_kst": "2026-12-29 19:00",
   "made_for_kids": false,
   "paid_promotion": true,
   "video_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/008-anc.mp4",
-  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=008-anc"
+  "relay_url": "https://everyonelovesjoon-png.github.io/knowing-buy-channel/relay/?v=008-anc",
+  "cover_url": "https://raw.githubusercontent.com/everyonelovesjoon-png/knowing-buy-channel/main/outbox/008-anc.jpg"
  }
 ]

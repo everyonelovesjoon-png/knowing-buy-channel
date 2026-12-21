@@ -1,61 +1,67 @@
 {
- "id": "008-anc",
- "title": "노이즈캔슬링이 소리를 지우는 원리 #Shorts",
- "cta": "프로필 링크에서 제품 보기",
- "tags": [
-  "노이즈캔슬링",
-  "무선이어폰",
-  "ANC",
-  "생활과학"
- ],
- "criteria": [
-  "노이즈캔슬링(ANC) 지원",
-  "크기별 이어팁으로 밀착",
-  "오래 껴도 편한 착용감"
- ],
- "product_keyword": "노이즈캔슬링 무선이어폰",
- "scenes": [
-  {
-   "big": "소리로 소리를 지운다",
-   "image_prompt": "A person-less scene: unbranded wireless earbuds floating in a noisy subway car rendered as chaotic orange sound waves that fade to calm near the earbuds",
-   "narration": [
-    "노이즈캔슬링은 소리로 소리를 지워요."
-   ]
-  },
-  {
-   "big": "정반대 파동",
-   "image_prompt": "An orange sound wave and an inverted blue sound wave meeting and flattening into a calm straight line, clean scientific diagram style without labels",
-   "narration": [
-    "마이크로 바깥 소음을 듣고,",
-    "정반대 파동을 만들어 상쇄하거든요."
-   ]
-  },
-  {
-   "big": "낮은 소리에 강하다",
-   "image_prompt": "Cutaway of an earbud sealed in an ear canal model: low rumbling waves cancelled, high sharp waves blocked by a soft silicone ear tip",
-   "narration": [
-    "그래서 엔진 같은 낮은 소리에 강하고,",
-    "높은 소리는 이어팁 밀착이 막아요."
-   ]
-  },
-  {
-   "big": "기준 통과 제품은?",
-   "image_prompt": "Unbranded wireless earbuds in an open charging case with several silicone ear tips of different sizes on a light wooden desk, warm light",
-   "narration": [
-    "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
-    "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-   ]
-  }
- ],
- "products": [],
- "sources": [
-  {
-   "claim": "ANC는 반대 위상 소리로 상쇄, 저주파에 효과적, 고주파는 차음이 유리",
-   "url": "https://en.wikipedia.org/wiki/Noise_canceling"
-  },
-  {
-   "claim": "마이크로 소음 측정 후 반전 신호 재생, 낮고 꾸준한 소리에 강함, 이어팁 밀착이 차음",
-   "url": "https://explainthatstuff.com/noisecancellingheadphones.html"
-  }
- ]
+  "id": "008-anc",
+  "title": "노이즈캔슬링이 소리를 지우는 원리 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "노이즈캔슬링",
+    "무선이어폰",
+    "ANC",
+    "생활과학"
+  ],
+  "criteria": [
+    "노이즈캔슬링(ANC) 지원",
+    "크기별 이어팁으로 밀착",
+    "오래 껴도 편한 착용감"
+  ],
+  "product_keyword": "노이즈캔슬링 무선이어폰",
+  "scenes": [
+    {
+      "big": "소리로 소리를 지운다",
+      "image_prompt": "A person-less scene: unbranded wireless earbuds floating in a noisy subway car rendered as chaotic orange sound waves that fade to calm near the earbuds",
+      "narration": [
+        "노이즈캔슬링, 사실 소리로 소리를 지워요."
+      ],
+      "hook": [
+        "소리로 소리를",
+        "지운다고?"
+      ],
+      "hl": "지운다고?",
+      "image_style": "photo"
+    },
+    {
+      "big": "정반대 파동",
+      "image_prompt": "An orange sound wave and an inverted blue sound wave meeting and flattening into a calm straight line, clean scientific diagram style without labels",
+      "narration": [
+        "마이크로 바깥 소음을 듣고,",
+        "정반대 파동을 만들어 상쇄하거든요."
+      ]
+    },
+    {
+      "big": "낮은 소리에 강하다",
+      "image_prompt": "Cutaway of an earbud sealed in an ear canal model: low rumbling waves cancelled, high sharp waves blocked by a soft silicone ear tip",
+      "narration": [
+        "그래서 엔진 같은 낮은 소리에 강하고,",
+        "높은 소리는 이어팁 밀착이 막아요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "Unbranded wireless earbuds in an open charging case with several silicone ear tips of different sizes on a light wooden desk, warm light",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "ANC는 반대 위상 소리로 상쇄, 저주파에 효과적, 고주파는 차음이 유리",
+      "url": "https://en.wikipedia.org/wiki/Noise_canceling"
+    },
+    {
+      "claim": "마이크로 소음 측정 후 반전 신호 재생, 낮고 꾸준한 소리에 강함, 이어팁 밀착이 차음",
+      "url": "https://explainthatstuff.com/noisecancellingheadphones.html"
+    }
+  ]
 }

@@ -32,6 +32,9 @@ def export(eps, start=None):
         data = json.loads((ep / "script.json").read_text())
         eid = data["id"]
         shutil.copy(ep / "short.mp4", out / f"{eid}.mp4")
+        cover = ep / "cover.jpg"
+        if cover.exists():
+            shutil.copy(cover, out / f"{eid}.jpg")
         meta = {
             "id": eid,
             "title": data["title"][:100],
@@ -42,6 +45,7 @@ def export(eps, start=None):
             "paid_promotion": True,  # 스튜디오 '유료 프로모션 포함' 체크
             "video_url": f"{RAW}/{eid}.mp4",
             "relay_url": f"{PAGES}/relay/?v={eid}",
+            "cover_url": f"{RAW}/{eid}.jpg" if cover.exists() else None,
         }
         (out / f"{eid}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
         items.append(meta)

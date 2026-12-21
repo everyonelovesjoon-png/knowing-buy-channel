@@ -1,61 +1,67 @@
 {
- "id": "003-humidifier",
- "title": "가습기 켜면 생기는 하얀 가루의 정체 #Shorts",
- "cta": "프로필 링크에서 제품 보기",
- "tags": [
-  "가습기",
-  "초음파가습기",
-  "가열식가습기",
-  "생활과학"
- ],
- "criteria": [
-  "가루가 싫으면 가열식·기화식",
-  "초음파식이면 증류수 사용",
-  "매일 비우고 자주 세척하기 쉬운 구조"
- ],
- "product_keyword": "기화식 가습기",
- "scenes": [
-  {
-   "big": "가구에 하얀 가루?",
-   "image_prompt": "A dark wooden table near a humidifier covered with a thin layer of fine white mineral dust, soft mist in the background",
-   "narration": [
-    "가습기 켜 뒀더니 가구에 하얀 가루가 앉았나요?"
-   ]
-  },
-  {
-   "big": "범인은 물속 미네랄",
-   "image_prompt": "Cutaway of an ultrasonic humidifier: a vibrating plate shattering water into fine mist that carries tiny glowing mineral particles into the air",
-   "narration": [
-    "초음파식은 물을 잘게 쪼개 그대로 뿌려서,",
-    "물속 미네랄까지 함께 날아가요."
-   ]
-  },
-  {
-   "big": "방식부터 고르세요",
-   "image_prompt": "Three humidifier concepts side by side as clean cutaways: a steam kettle style heater, a fan blowing through a wet wick filter, and an ultrasonic plate, editorial diagram style",
-   "narration": [
-    "가열식·기화식은 가루가 적고,",
-    "초음파식이면 증류수를 쓰세요."
-   ]
-  },
-  {
-   "big": "기준 통과 제품은?",
-   "image_prompt": "An unbranded minimal humidifier releasing gentle invisible moisture in a cozy bedroom, warm lamp light, clean surfaces",
-   "narration": [
-    "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
-    "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-   ]
-  }
- ],
- "products": [],
- "sources": [
-  {
-   "claim": "초음파·임펠러식은 미네랄을 공기 중으로 퍼뜨림(하얀 가루), 기화식·가열식은 적음, 증류수 권장, 매일 비우고 사흘마다 세척",
-   "url": "https://epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers"
-  },
-  {
-   "claim": "초음파식은 필터가 없어 미네랄이 하얀 가루로 나옴, 기화식은 필터가 줄임",
-   "url": "https://bobvila.com/articles/ultrasonic-vs-evaporative-humidifier"
-  }
- ]
+  "id": "003-humidifier",
+  "title": "가습기 켜면 생기는 하얀 가루의 정체 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "가습기",
+    "초음파가습기",
+    "가열식가습기",
+    "생활과학"
+  ],
+  "criteria": [
+    "가루가 싫으면 가열식·기화식",
+    "초음파식이면 증류수 사용",
+    "매일 비우고 자주 세척하기 쉬운 구조"
+  ],
+  "product_keyword": "기화식 가습기",
+  "scenes": [
+    {
+      "big": "가구에 하얀 가루?",
+      "image_prompt": "A dark wooden table near a humidifier covered with a thin layer of fine white mineral dust, soft mist in the background",
+      "narration": [
+        "가습기 옆 하얀 가루, 정체는 수돗물 속 미네랄이에요."
+      ],
+      "hook": [
+        "가습기 하얀 가루",
+        "정체는 미네랄"
+      ],
+      "hl": "미네랄",
+      "image_style": "photo"
+    },
+    {
+      "big": "범인은 물속 미네랄",
+      "image_prompt": "Cutaway of an ultrasonic humidifier: a vibrating plate shattering water into fine mist that carries tiny glowing mineral particles into the air",
+      "narration": [
+        "초음파식은 물을 잘게 쪼개 그대로 뿌려서,",
+        "물속 미네랄까지 함께 날아가요."
+      ]
+    },
+    {
+      "big": "방식부터 고르세요",
+      "image_prompt": "Three humidifier concepts side by side as clean cutaways: a steam kettle style heater, a fan blowing through a wet wick filter, and an ultrasonic plate, editorial diagram style",
+      "narration": [
+        "가열식·기화식은 가루가 적고,",
+        "초음파식이면 증류수를 쓰세요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "An unbranded minimal humidifier releasing gentle invisible moisture in a cozy bedroom, warm lamp light, clean surfaces",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "초음파·임펠러식은 미네랄을 공기 중으로 퍼뜨림(하얀 가루), 기화식·가열식은 적음, 증류수 권장, 매일 비우고 사흘마다 세척",
+      "url": "https://epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers"
+    },
+    {
+      "claim": "초음파식은 필터가 없어 미네랄이 하얀 가루로 나옴, 기화식은 필터가 줄임",
+      "url": "https://bobvila.com/articles/ultrasonic-vs-evaporative-humidifier"
+    }
+  ]
 }

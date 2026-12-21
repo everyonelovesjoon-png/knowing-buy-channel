@@ -1,65 +1,71 @@
 {
- "id": "007-zipper",
- "title": "지퍼에 YKK가 유독 많은 이유 #Shorts",
- "cta": "프로필 링크에서 제품 보기",
- "tags": [
-  "지퍼",
-  "YKK",
-  "가방",
-  "생활역사"
- ],
- "criteria": [
-  "지퍼 제조사 표기 확인",
-  "끝까지 걸림 없이 열리고 닫히는지",
-  "자주 여닫으면 튼튼한 지퍼"
- ],
- "product_keyword": "YKK 지퍼 백팩",
- "scenes": [
-  {
-   "big": "지퍼마다 YKK?",
-   "image_prompt": "Close-up of a metal zipper slider on a backpack, sharp product detail, warm light, no visible letters",
-   "narration": [
-    "가방, 바지 지퍼에 같은 회사가 유독 많죠?"
-   ]
-  },
-  {
-   "big": "처음엔 신발용",
-   "image_prompt": "Vintage 1890s style illustration of a clumsy hook-and-eye fastener on an old leather boot, sepia tones mixed with modern editorial style",
-   "narration": [
-    "지퍼는 1893년 신발 끈 대신 나온 발명품이에요.",
-    "1913년 개량되고 나서야 널리 쓰였죠."
-   ]
-  },
-  {
-   "big": "재료부터 직접",
-   "image_prompt": "A factory cutaway showing metal ingots, a custom machine, and finished zipper rolls in one continuous line, editorial 3D style",
-   "narration": [
-    "일본 YKK는 소재와 기계까지 직접 만들어 품질을 맞춰요.",
-    "그래서 세계 지퍼 시장 금액의 약 40%를 차지합니다."
-   ]
-  },
-  {
-   "big": "기준 통과 제품은?",
-   "image_prompt": "Unbranded backpacks with smooth metal zippers lined up on a light wooden shelf, warm morning light",
-   "narration": [
-    "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
-    "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-   ]
-  }
- ],
- "products": [],
- "sources": [
-  {
-   "claim": "저드슨 1893년 클래스프 로커(신발용), 선드백 1913년 개량, YKK",
-   "url": "https://en.wikipedia.org/wiki/Zipper"
-  },
-  {
-   "claim": "저드슨 1893년 부츠 끈 대체, 1913년 선드백 개량",
-   "url": "https://lemelson.mit.edu/resources/whitcomb-judson"
-  },
-  {
-   "claim": "YKK 소재·장비 자체 개발, 세계 시장 금액 기준 약 40%",
-   "url": "https://qz.com/1578410/a-brief-history-of-the-humble-zipper-from-levis-to-ykk"
-  }
- ]
+  "id": "007-zipper",
+  "title": "지퍼에 YKK가 유독 많은 이유 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "지퍼",
+    "YKK",
+    "가방",
+    "생활역사"
+  ],
+  "criteria": [
+    "지퍼 제조사 표기 확인",
+    "끝까지 걸림 없이 열리고 닫히는지",
+    "자주 여닫으면 튼튼한 지퍼"
+  ],
+  "product_keyword": "YKK 지퍼 백팩",
+  "scenes": [
+    {
+      "big": "지퍼마다 YKK?",
+      "image_prompt": "Close-up of a metal zipper slider on a backpack, sharp product detail, warm light, no visible letters",
+      "narration": [
+        "가방, 바지 지퍼마다 YKK가 찍힌 이유, 아세요?"
+      ],
+      "hook": [
+        "지퍼마다 YKK?",
+        "다 이유가 있다"
+      ],
+      "hl": "YKK",
+      "image_style": "photo"
+    },
+    {
+      "big": "처음엔 신발용",
+      "image_prompt": "Vintage 1890s style illustration of a clumsy hook-and-eye fastener on an old leather boot, sepia tones mixed with modern editorial style",
+      "narration": [
+        "지퍼는 1893년 신발 끈 대신 나온 발명품이에요.",
+        "1913년 개량되고 나서야 널리 쓰였죠."
+      ]
+    },
+    {
+      "big": "재료부터 직접",
+      "image_prompt": "A factory cutaway showing metal ingots, a custom machine, and finished zipper rolls in one continuous line, editorial 3D style",
+      "narration": [
+        "일본 YKK는 소재와 기계까지 직접 만들어 품질을 맞춰요.",
+        "그래서 세계 지퍼 시장 금액의 약 40%를 차지합니다."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "Unbranded backpacks with smooth metal zippers lined up on a light wooden shelf, warm morning light",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "저드슨 1893년 클래스프 로커(신발용), 선드백 1913년 개량, YKK",
+      "url": "https://en.wikipedia.org/wiki/Zipper"
+    },
+    {
+      "claim": "저드슨 1893년 부츠 끈 대체, 1913년 선드백 개량",
+      "url": "https://lemelson.mit.edu/resources/whitcomb-judson"
+    },
+    {
+      "claim": "YKK 소재·장비 자체 개발, 세계 시장 금액 기준 약 40%",
+      "url": "https://qz.com/1578410/a-brief-history-of-the-humble-zipper-from-levis-to-ykk"
+    }
+  ]
 }
