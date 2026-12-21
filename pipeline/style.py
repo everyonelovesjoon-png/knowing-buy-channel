@@ -9,7 +9,7 @@ HOT = "#E2572B"
 COLD = "#2F7FB8"
 LINE = "#C9C0B2"
 
-CHANNEL_NAME = "알고 사는 물건"
+CHANNEL_NAME = "사물해부실"
 VOICE = "ko-KR-InJoonNeural"
 
 # 공정위 추천·보증 심사지침: 영상 화면에 상시 표시, '광고' 명시, 같은 언어

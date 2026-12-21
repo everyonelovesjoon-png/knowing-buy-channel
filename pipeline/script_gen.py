@@ -42,7 +42,7 @@ class Pick(BaseModel):
     reasons: List[str]
 
 
-RESEARCH_PROMPT = """유튜브 채널 '알고 사는 물건'의 다음 편 자료를 조사해 주세요.
+RESEARCH_PROMPT = """유튜브 채널 '사물해부실'의 다음 편 자료를 조사해 주세요.
 주제: {topic}
 
 채널 성격: 생활 사물의 과학 원리와 역사를 풀고, 끝에 '고르는 기준' 2~3가지로 마무리하는 한국어 지식 채널.
