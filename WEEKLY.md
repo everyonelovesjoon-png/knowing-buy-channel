@@ -20,5 +20,5 @@ API 키 없이 돌리는 기본 경로. 매주 1회, 회사 PC가 켜져 있는 
    - 제목(ctrl+a 후 입력)·설명 입력, '아니요, 아동용이 아닙니다', 자세히 보기 > 유료 프로모션 '예', AI 사용 '예'(ChatGPT 이미지·AI 음성)
    - 공개 상태 > 예약 > meta.publish_at_kst 입력 > 예약
    - 한 편씩 사람 속도로 진행, 편 사이에 잠깐 대기
-8. **허브 갱신**: `data/hub.json`에 편(제목·공개 시각·분류·검색어·기준·제품 링크) 추가 → `python3 -m pipeline.hub`로 `docs/index.html`·썸네일 생성 후 푸시. 공개 전 편은 페이지에서 자동으로 숨김(?all=1 미리보기). queue.yaml done 이동.
+8. **허브 갱신**: `data/hub.json`에 편(제목·공개 시각·분류·검색어·기준·제품 링크) 추가 → `python3 -m pipeline.hub`로 `docs/index.html`·썸네일 생성 후 푸시. 같은 index.html·img/를 samulhaebusil/samulhaebusil.github.io 저장소(새 주소 samulhaebusil.github.io)에도 복사·푸시. 공개 전 편은 페이지에서 자동으로 숨김(?all=1 미리보기). queue.yaml done 이동.
 9. **보고**: 스레드에 예약 목록(날짜·제목)과 막힌 점 한 줄.
