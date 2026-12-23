@@ -56,7 +56,23 @@
       "image_prompt_b": "Close-up of a smooth clean knit sweater surface after pilling removal"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "url": "https://link.coupang.com/a/jHPTU1Mc5k",
+      "name": "필립스 보풀제거기 GC-026",
+      "why": "안전 커버·높이 조절"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPUacZ1BA",
+      "name": "크루거 보풀제거기 세탁소용 6중 충전식",
+      "why": "충전식·6중 날"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPUpoIt0S",
+      "name": "메이드조이 세탁소용 보풀제거기 MX-200",
+      "why": "충전식"
+    }
+  ],
   "sources": [
     {
       "claim": "마찰로 빠져나온 섬유가 엉켜 보풀, 합성섬유는 보풀이 떨어지지 않고 남음",

@@ -56,7 +56,23 @@
       "image_prompt_b": "Clear wrap roll being cut with its built-in cutter edge, close-up"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "url": "https://link.coupang.com/a/jHPUIJ8mxU",
+      "name": "크린랩 위생랩 100m",
+      "why": "PE 재질 표기"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPUXYWmAe",
+      "name": "코멧 슬라이딩 커터 위생랩 100m",
+      "why": "슬라이딩 커터"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPVc7meBw",
+      "name": "이지엔 슬라이드커팅 위생랩 200m, 2개",
+      "why": "슬라이드 커터·대용량"
+    }
+  ],
   "sources": [
     {
       "claim": "랩은 정전기와 표면 밀착으로 붙음, PVC가 더 잘 달라붙고 PE는 덜함",

@@ -56,7 +56,23 @@
       "image_prompt_b": "Close-up of keycaps being pulled off revealing colored switches, no letters"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "url": "https://link.coupang.com/a/jHPW1DsLfw",
+      "name": "한성컴퓨터 GK204 기계식 키보드 적축",
+      "why": "적축(조용한 편)"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPXgU6KAu",
+      "name": "앱코 축교환 기계식 유선 키보드",
+      "why": "축 교환 가능"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPXwce1Yq",
+      "name": "조이트론 JTMK-200L 기계식 키보드",
+      "why": "입문용 기계식"
+    }
+  ],
   "sources": [
     {
       "claim": "적축은 리니어, 갈축은 택타일, 청축은 클릭(소리)",

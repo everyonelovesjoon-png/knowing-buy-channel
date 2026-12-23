@@ -56,7 +56,23 @@
       "image_prompt_b": "Sizzling vegetables in a stainless pan, even golden browning, close-up"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "url": "https://link.coupang.com/a/jHP1ET3xZY",
+      "name": "한일스텐레스 인덕션 샤인 통3중 양수냄비 18cm",
+      "why": "통3중·인덕션"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHP1T79oCz",
+      "name": "에델코첸 인덕션 통3중 올데이 쿡웨어",
+      "why": "통3중·인덕션"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHP19sN32i",
+      "name": "한일스텐레스 인덕션 통3중 누들팟 편수냄비",
+      "why": "통3중·인덕션"
+    }
+  ],
   "sources": [
     {
       "claim": "클래드 냄비는 스테인리스 사이 알루미늄 코어로 열을 고르게 전달, 바닥만 덧댄 것과 전체 클래드 차이",

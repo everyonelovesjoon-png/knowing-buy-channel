@@ -56,7 +56,23 @@
       "image_prompt_b": "Knife being honed on a ceramic rod, sparks-free calm close-up"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "url": "https://link.coupang.com/a/jHP8nzMu3F",
+      "name": "카네자키 주방칼 식도",
+      "why": "장인 단조 주방칼"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHP8N4kzCe",
+      "name": "바겐슈타이거 라이벤 4 in 1 멀티 칼갈이",
+      "why": "날 각도 유지(관리용)"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHP9r9Kiw8",
+      "name": "마리슈타이거 4 in 1 멀티 칼 가위갈이",
+      "why": "날 각도 유지(관리용)"
+    }
+  ],
   "sources": [
     {
       "claim": "칼날은 사용하면서 날 끝이 휘고(롤링) 마모되어 무뎌짐",

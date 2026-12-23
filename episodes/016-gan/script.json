@@ -56,7 +56,23 @@
       "image_prompt_b": "Compact unbranded charger in a travel pouch with cables, neat flat lay"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "url": "https://link.coupang.com/a/jHPTbgfeTY",
+      "name": "신지모루 O PD 65W GaN 3포트 충전기",
+      "why": "GaN·65W·3포트"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPTqGX5dQ",
+      "name": "SKY 필 GaN 65X 65W 3포트 충전기",
+      "why": "GaN·65W·초미니"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPTFLtmUu",
+      "name": "신지모루 오피디 100W GaN 4포트 충전기",
+      "why": "GaN·100W·4포트"
+    }
+  ],
   "sources": [
     {
       "claim": "GaN은 실리콘보다 효율이 높아 열이 적고 부품을 작게 만들 수 있음",

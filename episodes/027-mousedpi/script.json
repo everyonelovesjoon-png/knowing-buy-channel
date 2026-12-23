@@ -56,7 +56,23 @@
       "image_prompt_b": "Hand resting comfortably on an unbranded mouse at a desk, close-up"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "url": "https://link.coupang.com/a/jHP2oCkhMa",
+      "name": "로지텍 무소음 무선 마우스 M331",
+      "why": "무선·무소음"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHP2DSpkjc",
+      "name": "UGREEN 4000DPI 인체공학 버티컬 마우스",
+      "why": "DPI 조절·버티컬 그립"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHP2ThbkHs",
+      "name": "큐센 무선 마우스 M1000",
+      "why": "무선·가성비"
+    }
+  ],
   "sources": [
     {
       "claim": "DPI는 1인치 이동당 커서 이동 픽셀, 높다고 더 좋은 것은 아님",

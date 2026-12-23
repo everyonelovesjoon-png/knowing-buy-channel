@@ -56,7 +56,23 @@
       "image_prompt_b": "Leftovers neatly wrapped in aluminum foil on a plate, soft kitchen light"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "url": "https://link.coupang.com/a/jHPP9CXHYi",
+      "name": "레이놀즈 알루미늄 쿠킹호일 30cm x 8m",
+      "why": "30cm 넓은 폭"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPQpfff8C",
+      "name": "삼아삭스호일 e 쿠킹호일 30m",
+      "why": "넉넉한 길이"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPQEzL2sK",
+      "name": "대한웰빙은박접시 호일 25cm x 30m",
+      "why": "가정용 표준 폭"
+    }
+  ],
   "sources": [
     {
       "claim": "마지막 압연 때 두 장을 겹쳐서, 롤러에 닿은 면만 반짝임. 조리 차이는 거의 없음",

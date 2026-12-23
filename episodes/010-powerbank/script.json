@@ -56,7 +56,23 @@
       "image_prompt_b": "Hand slipping an unbranded slim power bank into a backpack pocket, travel mood"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "url": "https://link.coupang.com/a/jHPN3LtHsi",
+      "name": "UGREEN 유그린 Nexode 100W 보조배터리 20000mAh",
+      "why": "약 74Wh·기내 반입 범위·100W 출력"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHQeJZpJHE",
+      "name": "앤커 졸로 파워뱅크 20000mAh 45W A110M",
+      "why": "약 74Wh·45W 출력"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPOyy6gBV",
+      "name": "오지렌 고속충전 초경량 보조배터리 10000mAh",
+      "why": "약 37Wh·가벼움"
+    }
+  ],
   "sources": [
     {
       "claim": "Wh = mAh × V / 1000, 항공 기내 반입 100Wh 기준",

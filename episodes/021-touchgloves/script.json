@@ -56,7 +56,23 @@
       "image_prompt_b": "Person texting with knit gloves on a snowy street, close-up of hands"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "url": "https://link.coupang.com/a/jHPXLy4D8K",
+      "name": "글램가드 겨울용 스마트폰 터치 기모 장갑",
+      "why": "손끝 터치·기모 안감"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPX0MnuRo",
+      "name": "위더스 눈송이 니트 스마트 터치장갑",
+      "why": "손끝 터치·니트"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPYf53tNk",
+      "name": "오제로 가죽 스마트 터치 장갑",
+      "why": "손끝 터치·안감"
+    }
+  ],
   "sources": [
     {
       "claim": "정전식 터치스크린은 손가락의 전기 전도를 감지, 일반 장갑은 절연",

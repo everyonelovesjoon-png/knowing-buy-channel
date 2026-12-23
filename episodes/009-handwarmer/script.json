@@ -56,7 +56,23 @@
       "image_prompt_b": "Two hands cupping a warm unbranded hand warmer outdoors at dusk, snow falling softly"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "url": "https://link.coupang.com/a/jHPNjGu3gW",
+      "name": "하루온 군인핫팩 포켓용 대용량 핫팩 160g, 30개",
+      "why": "손에 쥐는 포켓형·대용량"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPNy5wBZA",
+      "name": "해피데이 포켓형 대용량 핫팩 150g, 30개",
+      "why": "국내생산 포켓형"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPNOy5rB6",
+      "name": "쟈니베어 군인핫팩 특대형 180g, 30개",
+      "why": "특대형·긴 지속"
+    }
+  ],
   "sources": [
     {
       "claim": "철가루가 산소와 반응(산화)하며 열을 냄, 소금·활성탄·버미큘라이트가 반응을 도움",

@@ -56,7 +56,23 @@
       "image_prompt_b": "Open fridge with fresh vegetables in clean containers, bright and neat"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "url": "https://link.coupang.com/a/jHPZ7J4oge",
+      "name": "홈스타 냄새먹는 냉장고용 탈취제 참숯 420g, 2개",
+      "why": "참숯 성분"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHP0mXehPg",
+      "name": "산도깨비 큰 냉장고 참숯 탈취제 420g, 3개",
+      "why": "참숯·대형 냉장고"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHP0B9CxFs",
+      "name": "냉장고 활성탄 탈취제 야자활성탄",
+      "why": "활성탄 성분"
+    }
+  ],
   "sources": [
     {
       "claim": "활성탄이 베이킹소다보다 냉장고 냄새 제거에 효과적(테스트)",

@@ -56,7 +56,23 @@
       "image_prompt_b": "Person walking calmly with an open umbrella in windy rain, city lights"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "url": "https://link.coupang.com/a/jHP78H6XIa",
+      "name": "파라체이스 프리미엄 이중 캐노피 자동 장우산",
+      "why": "이중 캐노피"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPVDNV3NA",
+      "name": "썬마운틴 더블 캐노피 특대형 자동 골프우산",
+      "why": "이중 캐노피·특대형"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPVSWgL9w",
+      "name": "위브 고급형 암막 UV차단 골프우산 더블레이어",
+      "why": "이중 캐노피·UV 차단"
+    }
+  ],
   "sources": [
     {
       "claim": "이중(벤트) 캐노피가 바람을 빼서 뒤집힘을 줄임",

@@ -56,7 +56,23 @@
       "image_prompt_b": "Hand writing smoothly in a planner on a desk, warm light, no readable text"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "url": "https://link.coupang.com/a/jHP0RpTk2C",
+      "name": "모나미 FX 제타 펜 0.5mm, 12개",
+      "why": "저점도·0.5mm"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHP06C8og0",
+      "name": "코리아 파스텔 빈티지 니들 초저점도 볼펜",
+      "why": "초저점도"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHP1lUrFCe",
+      "name": "모리스 파스텔 이지플루이드 볼펜 3색 세트",
+      "why": "저점도 잉크"
+    }
+  ],
   "sources": [
     {
       "claim": "볼펜은 점도 높은 유성 잉크, 젤펜은 수성 젤 잉크로 부드러움",

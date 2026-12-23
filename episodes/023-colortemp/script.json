@@ -56,7 +56,23 @@
       "image_prompt_b": "Hand screwing an unbranded LED bulb into a lamp, soft glow"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "url": "https://link.coupang.com/a/jHQcXVliqi",
+      "name": "오스람 OM LED 벌브 10.5W 주백색",
+      "why": "주백색(약 4000K)·공부방"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHQddkbRbE",
+      "name": "닥터룩스 LED 전구 12W 주백색, 10개",
+      "why": "주백색·대용량"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHQdsjHy0a",
+      "name": "오스람 LED전구 10.5W 전구색, 2개",
+      "why": "전구색·침실"
+    }
+  ],
   "sources": [
     {
       "claim": "색온도(K): 낮으면 따뜻한 노란빛, 높으면 차가운 흰빛",

@@ -56,7 +56,23 @@
       "image_prompt_b": "An artist's sketchbook with soft shading drawn in graphite pencil, no letters"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "url": "https://link.coupang.com/a/jHPREioqYu",
+      "name": "스테들러 마스 루모그라프 100 연필 4B, 12개",
+      "why": "4B 진하기"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPRSZARjg",
+      "name": "톰보 모노J 연필 4B, 12개",
+      "why": "4B 진하기"
+    },
+    {
+      "url": "https://link.coupang.com/a/jHPR77pugK",
+      "name": "스테들러 트레디션 110 연필 4B, 12개",
+      "why": "4B·깎기 쉬운 나무"
+    }
+  ],
   "sources": [
     {
       "claim": "연필심은 흑연과 점토 혼합, 점토가 많을수록 H(단단), 흑연 많을수록 B(진함)",
