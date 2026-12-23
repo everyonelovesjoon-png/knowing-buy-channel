@@ -1,0 +1,902 @@
+# 주제 후보 99개 (12-23 ChatGPT 발굴 → Claude 1차 검토)
+# grade A: 훅이 강하고 제품 연결이 쉬움 / B: 사실은 맞지만 훅이 약함
+# 사실은 교과서 수준으로 맞는지 1차 확인함. 근거 URL은 대본 작성 때 직접 열어 다시 확인(주간 파이프라인 기준)
+- 'no': 1
+  item: 압력솥
+  fact: 압력이 높아지면 물의 끓는점도 높아진다.
+  criteria:
+  - 압력 조절
+  - 안전밸브
+  - 열원 호환성
+  source: https://en.wikipedia.org/wiki/Pressure_cooking
+  grade: A
+- 'no': 2
+  item: 인덕션
+  fact: 상판이 아니라 냄비 자체에서 열이 발생한다.
+  criteria:
+  - 화구 출력
+  - 용기 호환성
+  - 과열 방지
+  source: https://en.wikipedia.org/wiki/Induction_cooking
+  grade: A
+- 'no': 3
+  item: 에어프라이어
+  fact: 기름 대신 빠르게 순환하는 뜨거운 공기로 익힌다.
+  criteria:
+  - 바스켓 용량
+  - 온도 범위
+  - 세척 편의성
+  source: https://en.wikipedia.org/wiki/Air_fryer
+  grade: A
+- 'no': 4
+  item: 토스터
+  fact: 빵의 갈색 표면은 주로 마이야르 반응으로 생긴다.
+  criteria:
+  - 굽기 조절
+  - 투입구 너비
+  - 부스러기 받침
+  source: https://en.wikipedia.org/wiki/Maillard_reaction
+  grade: A
+- 'no': 5
+  item: 주철 프라이팬
+  fact: 주철 팬의 시즈닝은 기름이 중합되어 형성된다.
+  criteria:
+  - 무게
+  - 시즈닝 상태
+  - 열원 호환성
+  source: https://en.wikipedia.org/wiki/Seasoning_(cookware)
+  grade: A
+- 'no': 6
+  item: 실리콘 조리도구
+  fact: 실리콘은 탄소 대신 규소와 산소가 골격을 이룬다.
+  criteria:
+  - 내열 온도
+  - 식품용 적합성
+  - 일체형 구조
+  source: https://www.britannica.com/science/silicone
+  grade: A
+- 'no': 7
+  item: 유리 밀폐용기
+  fact: 붕규산유리는 일반 유리보다 열팽창률이 낮다.
+  criteria:
+  - 유리 종류
+  - 밀폐력
+  - 사용 가능 온도
+  source: https://en.wikipedia.org/wiki/Borosilicate_glass
+  grade: A
+- 'no': 8
+  item: 나무 도마
+  fact: 나무는 주변 습도에 따라 팽창하고 수축한다.
+  criteria:
+  - 목재 종류
+  - 두께
+  - 건조 편의성
+  source: https://en.wikipedia.org/wiki/Wood
+  grade: A
+- 'no': 9
+  item: 주방 전자저울
+  fact: 하중에 따른 금속의 미세한 변형으로 무게를 잰다.
+  criteria:
+  - 측정 단위
+  - 최대 하중
+  - 영점 기능
+  source: https://en.wikipedia.org/wiki/Load_cell
+  grade: B
+- 'no': 10
+  item: 요리용 탐침 온도계
+  fact: 일부 전자 온도계는 온도에 따른 저항 변화를 이용한다.
+  criteria:
+  - 측정 정확도
+  - 응답 속도
+  - 방수 성능
+  source: https://en.wikipedia.org/wiki/Thermistor
+  grade: B
+- 'no': 11
+  item: 커피 핸드밀
+  fact: 분쇄 입자가 작아지면 물과 닿는 표면적이 커진다.
+  criteria:
+  - 분쇄날 재질
+  - 입도 조절
+  - 분쇄 균일성
+  source: https://en.wikipedia.org/wiki/Coffee_preparation
+  grade: A
+- 'no': 12
+  item: 모카포트
+  fact: 가열로 생긴 압력이 물을 커피 가루 위로 밀어 올린다.
+  criteria:
+  - 추출 용량
+  - 안전밸브
+  - 열원 호환성
+  source: https://en.wikipedia.org/wiki/Moka_pot
+  grade: A
+- 'no': 13
+  item: 프렌치프레스
+  fact: 금속 필터는 종이 필터보다 커피 오일을 잘 통과시킨다.
+  criteria:
+  - 필터 구조
+  - 용기 재질
+  - 분해 세척
+  source: https://en.wikipedia.org/wiki/French_press
+  grade: A
+  note: 메탈 필터가 커피 오일·미분을 더 통과(맞음)
+- 'no': 14
+  item: 커피 드리퍼
+  fact: 커피 추출에는 물에 녹는 성분의 용해가 관여한다.
+  criteria:
+  - 필터 호환성
+  - 배수 구조
+  - 재질
+  source: https://en.wikipedia.org/wiki/Coffee_extraction
+  grade: B
+- 'no': 15
+  item: 우유 거품기
+  fact: 우유 단백질이 기포 표면을 감싸 거품을 안정시킨다.
+  criteria:
+  - 가열 기능
+  - 거품 용량
+  - 세척 편의성
+  source: https://en.wikipedia.org/wiki/Microfoam
+  grade: A
+- 'no': 16
+  item: 탄산수 제조기
+  fact: 압력이 높을수록 물에 더 많은 이산화탄소가 녹는다.
+  criteria:
+  - 실린더 호환성
+  - 압력 안전장치
+  - 용기 용량
+  source: https://www.britannica.com/science/Henrys-law
+  grade: A
+- 'no': 17
+  item: 진공포장기
+  fact: 공기를 제거해도 모든 미생물의 증식이 멈추지는 않는다.
+  criteria:
+  - 밀봉 성능
+  - 전용 봉투 가격
+  - 습식 모드
+  source: https://en.wikipedia.org/wiki/Vacuum_packing
+  grade: A
+- 'no': 18
+  item: 아이스크림 제조기
+  fact: 얼리는 동안 저어 주면 큰 얼음 결정의 형성을 줄인다.
+  criteria:
+  - 제조 용량
+  - 냉각 방식
+  - 세척 편의성
+  source: https://en.wikipedia.org/wiki/Ice_cream_maker
+  grade: A
+- 'no': 19
+  item: 요거트 제조기
+  fact: 유산균이 유당을 젖산으로 바꾸면서 우유가 굳는다.
+  criteria:
+  - 온도 유지
+  - 시간 설정
+  - 용기 재질
+  source: https://www.britannica.com/topic/yogurt
+  grade: A
+- 'no': 20
+  item: 계란찜기
+  fact: 달걀은 열로 단백질 구조가 변하면서 굳는다.
+  criteria:
+  - 조리 용량
+  - 물 부족 차단
+  - 세척 편의성
+  source: https://www.britannica.com/science/denaturation
+  grade: B
+- 'no': 21
+  item: 와인 오프너
+  fact: 스크루 방식 오프너는 회전력을 직선 운동으로 바꾼다.
+  criteria:
+  - 스크루 구조
+  - 손잡이 그립
+  - 내구성
+  source: https://en.wikipedia.org/wiki/Screw_(simple_machine)
+  grade: B
+- 'no': 22
+  item: 주방 가위
+  fact: 손잡이에서 힘을 주는 지점이 멀수록 지렛대 효과가 커진다.
+  criteria:
+  - 분리 세척
+  - 날 재질
+  - 손잡이 길이
+  source: https://www.britannica.com/technology/lever
+  grade: A
+- 'no': 23
+  item: 스테인리스 식기
+  fact: 크로뮴이 만드는 얇은 산화막이 부식을 억제한다.
+  criteria:
+  - 강종
+  - 표면 마감
+  - 식품용 적합성
+  source: https://www.britannica.com/technology/stainless-steel
+  grade: A
+- 'no': 24
+  item: 무쇠 그릴팬
+  fact: 무쇠는 열전도율보다 큰 열용량이 강점이다.
+  criteria:
+  - 팬 무게
+  - 표면 구조
+  - 열원 호환성
+  source: https://en.wikipedia.org/wiki/Cast-iron_cookware
+  grade: A
+  note: 무쇠는 열전도는 낮고 열용량이 큼(맞음)
+- 'no': 25
+  item: 주방 타이머
+  fact: 태엽식 타이머는 감긴 스프링에 에너지를 저장한다.
+  criteria:
+  - 설정 범위
+  - 알림 음량
+  - 조작 편의성
+  source: https://en.wikipedia.org/wiki/Clockwork
+  grade: B
+- 'no': 26
+  item: 선풍기
+  fact: 선풍기는 방보다 사람을 시원하게 만드는 기기다.
+  criteria:
+  - 풍량
+  - 소음
+  - 소비전력
+  source: https://www.energy.gov/indianenergy/articles/energy-saving-hacks-beat-summer-heat
+  grade: A
+  note: 근거 URL 직접 확인 필요(energy.gov 하위 주소)
+- 'no': 27
+  item: 냉풍기
+  fact: 물의 증발 과정에서 주변의 열을 흡수한다.
+  criteria:
+  - 물통 용량
+  - 풍량
+  - 필터 관리
+  source: https://www.energy.gov/energysaver/evaporative-coolers
+  grade: A
+- 'no': 28
+  item: 소형 제습기
+  fact: 펠티어식 제습기는 전기로 온도 차이를 만든다.
+  criteria:
+  - 일일 제습량
+  - 사용 면적
+  - 물통 용량
+  source: https://en.wikipedia.org/wiki/Thermoelectric_cooling
+  grade: A
+  note: 소형 제습기 상당수가 펠티어식(제품 표기 확인)
+- 'no': 29
+  item: 공기청정기
+  fact: HEPA 필터는 0.3㎛보다 작은 입자도 포집한다.
+  criteria:
+  - 청정공기 공급률
+  - 필터 가격
+  - 소음
+  source: https://www.epa.gov/indoor-air-quality-iaq/what-hepa-filter
+  grade: A
+  note: '"0.3㎛가 가장 거르기 어려운 크기"로 쓰면 더 정확'
+- 'no': 30
+  item: 진공청소기
+  fact: 청소기 내부와 외부의 압력 차이로 공기가 유입된다.
+  criteria:
+  - 흡입 성능
+  - 필터 구조
+  - 먼지통 관리
+  source: https://en.wikipedia.org/wiki/Vacuum_cleaner
+  grade: B
+- 'no': 31
+  item: 스팀청소기
+  fact: 수증기가 물로 응결할 때 많은 열을 방출한다.
+  criteria:
+  - 예열 시간
+  - 스팀 지속 시간
+  - 바닥재 호환성
+  source: https://www.britannica.com/science/latent-heat
+  grade: A
+- 'no': 32
+  item: 극세사 밀대
+  fact: 가느다란 섬유는 같은 부피에서 표면적이 더 크다.
+  criteria:
+  - 패드 재질
+  - 헤드 회전
+  - 교체 비용
+  source: https://en.wikipedia.org/wiki/Microfiber
+  grade: A
+- 'no': 33
+  item: 고무 스퀴지
+  fact: 고무날은 표면에 밀착해 물을 물리적으로 밀어낸다.
+  criteria:
+  - 날 탄성
+  - 헤드 너비
+  - 교체 가능 여부
+  source: https://en.wikipedia.org/wiki/Squeegee
+  grade: B
+- 'no': 34
+  item: 배수구 압축기
+  fact: 배수구 내부의 압력 차이를 이용해 막힘을 제거한다.
+  criteria:
+  - 밀착 구조
+  - 배수구 호환성
+  - 손잡이 강도
+  source: https://en.wikipedia.org/wiki/Plunger
+  grade: A
+- 'no': 35
+  item: 스팀다리미
+  fact: 수분과 열은 면섬유의 수소결합 재배열을 돕는다.
+  criteria:
+  - 스팀 분사량
+  - 온도 조절
+  - 자동 전원 차단
+  source: https://en.wikipedia.org/wiki/Ironing
+  grade: A
+- 'no': 36
+  item: 의류 건조대
+  fact: 습도가 낮고 공기가 잘 흐를수록 증발이 빨라진다.
+  criteria:
+  - 통풍 간격
+  - 최대 하중
+  - 접이식 구조
+  source: https://en.wikipedia.org/wiki/Evaporation
+  grade: B
+- 'no': 37
+  item: 세탁세제
+  fact: 계면활성제에는 물과 기름에 친한 부분이 함께 있다.
+  criteria:
+  - 세탁기 호환성
+  - 권장 사용량
+  - 향료 여부
+  source: https://www.britannica.com/science/surfactant
+  grade: A
+- 'no': 38
+  item: 섬유유연제
+  fact: 일부 유연제는 섬유 표면의 마찰을 줄인다.
+  criteria:
+  - 섬유 적합성
+  - 향료 여부
+  - 권장 사용량
+  source: https://en.wikipedia.org/wiki/Fabric_softener
+  grade: A
+- 'no': 39
+  item: 산소계 표백제
+  fact: 과탄산나트륨은 물에 녹으면 과산화수소를 방출한다.
+  criteria:
+  - 유효성분
+  - 사용 가능 소재
+  - 권장 온도
+  source: https://en.wikipedia.org/wiki/Sodium_percarbonate
+  grade: A
+- 'no': 40
+  item: 옷장 제습제
+  fact: 염화칼슘은 공기 중 수분을 흡수해 스스로 녹는다.
+  criteria:
+  - 흡습 용량
+  - 누수 방지
+  - 교체 주기
+  source: https://en.wikipedia.org/wiki/Deliquescence
+  grade: A
+- 'no': 41
+  item: 실리카겔 제습제
+  fact: 실리카겔은 미세한 구멍 표면에 수분을 흡착한다.
+  criteria:
+  - 흡습 용량
+  - 재생 가능 여부
+  - 포장 내구성
+  source: https://en.wikipedia.org/wiki/Silica_gel
+  grade: A
+- 'no': 42
+  item: 암막커튼
+  fact: 커튼은 빛뿐 아니라 창문을 통한 열 손실도 줄인다.
+  criteria:
+  - 차광률
+  - 원단 밀도
+  - 창문 밀착성
+  source: https://www.energy.gov/energysaver/energy-efficient-window-coverings
+  grade: A
+- 'no': 43
+  item: 단열 에어캡
+  fact: 공기를 가둔 구조가 열 전달을 늦춘다.
+  criteria:
+  - 기포 크기
+  - 시트 두께
+  - 부착 방식
+  source: https://www.energy.gov/energysaver/insulation
+  grade: A
+- 'no': 44
+  item: 문풍지
+  fact: 문틈으로 흐르는 공기를 막으면 열 손실이 줄어든다.
+  criteria:
+  - 틈새 규격
+  - 복원력
+  - 접착 내구성
+  source: https://www.energy.gov/energysaver/weatherstripping
+  grade: A
+- 'no': 45
+  item: 창문 단열필름
+  fact: 저방사 필름은 적외선 복사열의 전달을 줄인다.
+  criteria:
+  - 가시광선 투과율
+  - 열 차단 성능
+  - 유리 호환성
+  source: https://www.energy.gov/energysaver/energy-efficient-window-coverings
+  grade: A
+- 'no': 46
+  item: 코르크 매트
+  fact: 코르크는 공기가 들어 있는 미세한 세포로 이루어져 있다.
+  criteria:
+  - 두께
+  - 밀도
+  - 표면 방수 처리
+  source: https://www.britannica.com/topic/cork
+  grade: A
+- 'no': 47
+  item: 규조토 발매트
+  fact: 규조토는 미세조류의 껍질이 쌓여 만들어진 물질이다.
+  criteria:
+  - 흡수 성능
+  - 성분 안전성
+  - 미끄럼 방지
+  source: https://www.britannica.com/science/diatomaceous-earth
+  grade: A
+- 'no': 48
+  item: 욕실 흡착식 선반
+  fact: 흡착판을 벽에 누르는 힘은 외부 대기압에서 나온다.
+  criteria:
+  - 부착면 호환성
+  - 허용 하중
+  - 흡착판 크기
+  source: https://en.wikipedia.org/wiki/Suction_cup
+  grade: A
+- 'no': 49
+  item: 디지털 온습도계
+  fact: 정전용량식 습도계는 수분에 따른 전기적 변화를 측정한다.
+  criteria:
+  - 측정 정확도
+  - 갱신 주기
+  - 화면 가독성
+  source: https://en.wikipedia.org/wiki/Hygrometer
+  grade: A
+- 'no': 50
+  item: 벽시계
+  fact: 쿼츠 시계는 수정의 일정한 진동으로 시간을 잰다.
+  criteria:
+  - 무브먼트 소음
+  - 숫자 가독성
+  - 전원 방식
+  source: https://en.wikipedia.org/wiki/Quartz_clock
+  grade: A
+- 'no': 51
+  item: 모니터 조명
+  fact: 광원의 위치와 각도를 조절하면 화면 반사를 줄일 수 있다.
+  criteria:
+  - 눈부심 방지
+  - 밝기 조절
+  - 모니터 호환성
+  source: https://www.osha.gov/etools/computer-workstations/workstation-environment
+  grade: A
+  note: 근거 URL 직접 확인 필요
+- 'no': 52
+  item: 편광 선글라스
+  fact: 편광 렌즈는 특정 방향으로 진동하는 빛을 차단한다.
+  criteria:
+  - 자외선 차단
+  - 편광 성능
+  - 착용감
+  source: https://www.britannica.com/science/polarization-physics
+  grade: A
+- 'no': 53
+  item: 돋보기
+  fact: 볼록렌즈는 초점 안쪽의 물체를 확대해 보여 준다.
+  criteria:
+  - 배율
+  - 렌즈 지름
+  - 왜곡 정도
+  source: https://en.wikipedia.org/wiki/Magnifying_glass
+  grade: B
+- 'no': 54
+  item: 화장용 확대거울
+  fact: 오목거울은 가까운 물체의 확대된 정립상을 만든다.
+  criteria:
+  - 확대 배율
+  - 거울 크기
+  - 각도 조절
+  source: https://en.wikipedia.org/wiki/Curved_mirror
+  grade: A
+- 'no': 55
+  item: LED 손전등
+  fact: LED는 반도체 내부의 전자와 정공이 결합하며 빛을 낸다.
+  criteria:
+  - 광량
+  - 사용 시간
+  - 방수 등급
+  source: https://www.britannica.com/technology/LED
+  grade: A
+- 'no': 56
+  item: 태양광 정원등
+  fact: 태양전지는 빛에너지를 전기에너지로 직접 변환한다.
+  criteria:
+  - 패널 출력
+  - 배터리 용량
+  - 방수 등급
+  source: https://www.energy.gov/eere/solar/solar-photovoltaic-cell-basics
+  grade: A
+- 'no': 57
+  item: 동작감지 센서등
+  fact: PIR 센서는 사람에게서 나오는 적외선의 변화를 감지한다.
+  criteria:
+  - 감지 거리
+  - 감지 각도
+  - 점등 시간
+  source: https://en.wikipedia.org/wiki/Passive_infrared_sensor
+  grade: A
+- 'no': 58
+  item: 멀티탭
+  fact: 전선의 저항 때문에 전류가 흐르면 열이 발생한다.
+  criteria:
+  - 정격 전력
+  - 과부하 차단
+  - 안전 인증
+  source: https://en.wikipedia.org/wiki/Joule_heating
+  grade: A
+- 'no': 59
+  item: 충전식 건전지
+  fact: 니켈수소전지는 수소를 저장하는 합금을 사용한다.
+  criteria:
+  - 정격 용량
+  - 자연 방전율
+  - 충전기 호환성
+  source: https://en.wikipedia.org/wiki/Nickel%E2%80%93metal_hydride_battery
+  grade: A
+- 'no': 60
+  item: 무선 충전기
+  fact: 무선 충전은 변화하는 자기장으로 전류를 유도한다.
+  criteria:
+  - 충전 규격
+  - 발열 관리
+  - 기기 호환성
+  source: https://en.wikipedia.org/wiki/Inductive_charging
+  grade: A
+- 'no': 61
+  item: USB 메모리
+  fact: 전원이 없어도 플래시 메모리에 데이터가 남는다.
+  criteria:
+  - 실사용 속도
+  - 저장 용량
+  - 단자 규격
+  source: https://www.britannica.com/technology/flash-memory
+  grade: B
+- 'no': 62
+  item: 외장 SSD
+  fact: SSD는 하드디스크와 달리 회전하는 원판이 없다.
+  criteria:
+  - 전송 속도
+  - 저장 용량
+  - 보증 기간
+  source: https://en.wikipedia.org/wiki/Solid-state_drive
+  grade: A
+- 'no': 63
+  item: 메모리카드
+  fact: 플래시 메모리는 데이터를 지우고 쓰는 횟수에 한계가 있다.
+  criteria:
+  - 지속 쓰기 속도
+  - 내구성
+  - 기기 호환성
+  source: https://en.wikipedia.org/wiki/Flash_memory
+  grade: A
+- 'no': 64
+  item: 웹캠
+  fact: 이미지 센서는 빛을 전기 신호로 변환한다.
+  criteria:
+  - 센서 해상도
+  - 저조도 성능
+  - 초점 방식
+  source: https://en.wikipedia.org/wiki/Active-pixel_sensor
+  grade: B
+- 'no': 65
+  item: USB 마이크
+  fact: 콘덴서 마이크는 소리로 인한 정전용량 변화를 이용한다.
+  criteria:
+  - 지향성
+  - 감도
+  - 연결 방식
+  source: https://en.wikipedia.org/wiki/Microphone
+  grade: A
+- 'no': 66
+  item: 스마트폰 삼각대
+  fact: 무게중심의 수직선이 지지면 밖으로 나가면 넘어진다.
+  criteria:
+  - 최대 하중
+  - 다리 구조
+  - 거치대 호환성
+  source: https://www.exploratorium.edu/tinkering/projects/balancing-sculptures
+  grade: A
+  note: 근거 URL 직접 확인 필요
+- 'no': 67
+  item: 노트북 쿨링패드
+  fact: 공기의 흐름은 대류에 의한 열 전달을 촉진한다.
+  criteria:
+  - 팬 위치
+  - 풍량
+  - 소음
+  source: https://www.britannica.com/science/convection
+  grade: B
+- 'no': 68
+  item: 와이파이 공유기
+  fact: 와이파이는 눈에 보이지 않는 전파로 데이터를 전달한다.
+  criteria:
+  - 지원 주파수
+  - 무선 규격
+  - 사용 면적
+  source: https://en.wikipedia.org/wiki/Wi-Fi
+  grade: B
+- 'no': 69
+  item: HDMI 케이블
+  fact: 디지털 영상은 연속적인 색 변화가 아닌 수치로 전송된다.
+  criteria:
+  - 지원 대역폭
+  - 인증 규격
+  - 케이블 길이
+  source: https://en.wikipedia.org/wiki/HDMI
+  grade: B
+- 'no': 70
+  item: 레이저 프레젠터
+  fact: 레이저 빛은 일반 조명보다 방향성이 높다.
+  criteria:
+  - 레이저 안전 등급
+  - 작동 거리
+  - 버튼 배치
+  source: https://www.britannica.com/technology/laser
+  grade: B
+- 'no': 71
+  item: 라벨 프린터
+  fact: 감열식 프린터는 열로 종이의 색을 바꾼다.
+  criteria:
+  - 인쇄 방식
+  - 라벨 가격
+  - 지원 너비
+  source: https://en.wikipedia.org/wiki/Thermal_printing
+  grade: A
+- 'no': 72
+  item: 문서세단기
+  fact: 교차 절단 방식은 종이를 작은 조각으로 자른다.
+  criteria:
+  - 보안 등급
+  - 연속 작동 시간
+  - 투입 매수
+  source: https://en.wikipedia.org/wiki/Paper_shredder
+  grade: B
+- 'no': 73
+  item: 코팅기
+  fact: 열 코팅기는 열로 필름의 접착층을 활성화한다.
+  criteria:
+  - 지원 규격
+  - 필름 두께
+  - 역회전 기능
+  source: https://en.wikipedia.org/wiki/Lamination
+  grade: B
+- 'no': 74
+  item: 화이트보드
+  fact: 건식 마커의 잉크는 매끄러운 표면에 쉽게 지워지도록 설계된다.
+  criteria:
+  - 표면 재질
+  - 자석 부착
+  - 지움 성능
+  source: https://en.wikipedia.org/wiki/Whiteboard
+  grade: B
+- 'no': 75
+  item: 포스트잇 세트
+  fact: 포스트잇은 강한 접착제를 개발하려다 나온 발명품이다.
+  criteria:
+  - 재부착 성능
+  - 종이 크기
+  - 필기 적합성
+  source: https://en.wikipedia.org/wiki/Post-it_note
+  grade: A
+- 'no': 76
+  item: 벨크로 정리밴드
+  fact: 벨크로는 옷에 붙는 우엉 열매에서 영감을 얻었다.
+  criteria:
+  - 결합 강도
+  - 반복 사용 내구성
+  - 밴드 길이
+  source: https://en.wikipedia.org/wiki/Hook-and-loop_fastener
+  grade: A
+- 'no': 78
+  item: 줄자
+  fact: 금속 줄자의 휘어진 단면은 펼쳤을 때 강성을 높인다.
+  criteria:
+  - 측정 길이
+  - 테이프 너비
+  - 잠금 구조
+  source: https://en.wikipedia.org/wiki/Tape_measure
+  grade: A
+- 'no': 79
+  item: 수평계
+  fact: 액체 속 기포는 중력 때문에 가장 높은 곳으로 이동한다.
+  criteria:
+  - 측정 정확도
+  - 본체 길이
+  - 기포 가독성
+  source: https://en.wikipedia.org/wiki/Spirit_level
+  grade: A
+- 'no': 80
+  item: 전동 드라이버
+  fact: 감속 기어는 회전 속도를 낮추는 대신 토크를 높인다.
+  criteria:
+  - 최대 토크
+  - 토크 조절
+  - 비트 호환성
+  source: https://en.wikipedia.org/wiki/Gear_train
+  grade: A
+- 'no': 81
+  item: 육각렌치 세트
+  fact: 육각 소켓 나사는 머리 안쪽에서 회전력을 전달한다.
+  criteria:
+  - 강재 종류
+  - 규격 구성
+  - 표면 마감
+  source: https://en.wikipedia.org/wiki/Hex_key
+  grade: B
+- 'no': 82
+  item: 라쳇 렌치
+  fact: 톱니와 걸쇠가 한 방향으로만 회전력을 전달한다.
+  criteria:
+  - 톱니 수
+  - 허용 토크
+  - 소켓 호환성
+  source: https://en.wikipedia.org/wiki/Ratchet_(device)
+  grade: A
+- 'no': 83
+  item: 네오디뮴 자석 후크
+  fact: 네오디뮴 자석은 희토류 합금으로 만든 영구자석이다.
+  criteria:
+  - 부착면 재질
+  - 허용 하중
+  - 부식 방지
+  source: https://en.wikipedia.org/wiki/Neodymium_magnet
+  grade: A
+- 'no': 84
+  item: 자전거 공기펌프
+  fact: 공기를 압축하면 온도가 올라갈 수 있다.
+  criteria:
+  - 최대 압력
+  - 밸브 호환성
+  - 압력계 유무
+  source: https://en.wikipedia.org/wiki/Adiabatic_process
+  grade: A
+- 'no': 85
+  item: 자전거 헬멧
+  fact: 헬멧 내부의 폼이 찌그러지면서 충격에너지를 흡수한다.
+  criteria:
+  - 안전 인증
+  - 머리 둘레
+  - 고정 구조
+  source: https://en.wikipedia.org/wiki/Bicycle_helmet
+  grade: A
+- 'no': 86
+  item: 요가매트
+  fact: 표면의 마찰력이 손발의 미끄러짐을 줄인다.
+  criteria:
+  - 미끄럼 방지
+  - 두께
+  - 복원력
+  source: https://www.britannica.com/science/friction
+  grade: B
+- 'no': 87
+  item: 마사지 폼롤러
+  fact: 접촉 면적이 작을수록 같은 힘에서 압력이 커진다.
+  criteria:
+  - 표면 형태
+  - 경도
+  - 길이
+  source: https://www.britannica.com/science/pressure
+  grade: A
+- 'no': 88
+  item: 운동용 저항밴드
+  fact: 고무는 늘어날 때 탄성에너지를 저장한다.
+  criteria:
+  - 저항 강도
+  - 소재
+  - 파손 내구성
+  source: https://en.wikipedia.org/wiki/Elastic_energy
+  grade: B
+- 'no': 89
+  item: 디지털 체중계
+  fact: 체중계는 몸이 가하는 힘을 질량 단위로 환산한다.
+  criteria:
+  - 측정 단위
+  - 최대 하중
+  - 반복 측정 일관성
+  source: https://en.wikipedia.org/wiki/Weighing_scale
+  grade: B
+- 'no': 90
+  item: 체성분 체중계
+  fact: 지방과 수분이 많은 조직은 전기적 특성이 다르다.
+  criteria:
+  - 전극 구조
+  - 측정 일관성
+  - 앱 호환성
+  source: https://en.wikipedia.org/wiki/Bioelectrical_impedance_analysis
+  grade: A
+- 'no': 91
+  item: 헤어드라이어
+  fact: 바람과 열은 머리카락의 물이 증발하는 속도를 높인다.
+  criteria:
+  - 풍량
+  - 온도 조절
+  - 과열 방지
+  source: https://en.wikipedia.org/wiki/Hair_dryer
+  grade: B
+- 'no': 92
+  item: 헤어 고데기
+  fact: 열은 머리카락의 수소결합을 일시적으로 재배열한다.
+  criteria:
+  - 온도 조절
+  - 열판 재질
+  - 자동 전원 차단
+  source: https://en.wikipedia.org/wiki/Hair_straightening
+  grade: A
+- 'no': 93
+  item: 전기면도기
+  fact: 망형 면도기는 얇은 금속망 아래에서 날이 움직인다.
+  criteria:
+  - 헤드 방식
+  - 방수 성능
+  - 교체날 가격
+  source: https://en.wikipedia.org/wiki/Electric_shaver
+  grade: B
+- 'no': 94
+  item: 다운 재킷
+  fact: 다운 사이에 갇힌 공기가 체온의 손실을 늦춘다.
+  criteria:
+  - 필파워
+  - 충전량
+  - 겉감 방풍성
+  source: https://en.wikipedia.org/wiki/Down_feather
+  grade: A
+- 'no': 95
+  item: 플리스 재킷
+  fact: 기모 섬유 사이에 갇힌 공기가 단열층을 만든다.
+  criteria:
+  - 원단 중량
+  - 기모 밀도
+  - 방풍성
+  source: https://en.wikipedia.org/wiki/Polar_fleece
+  grade: A
+- 'no': 96
+  item: 압축 여행용 파우치
+  fact: 옷 사이의 공기를 줄이면 짐의 부피를 줄일 수 있다.
+  criteria:
+  - 압축 방식
+  - 지퍼 내구성
+  - 수납 용량
+  source: https://en.wikipedia.org/wiki/Vacuum_packing
+  grade: A
+- 'no': 97
+  item: 여행용 캐리어
+  fact: 바퀴는 미끄럼 운동을 구름 운동으로 바꿔 저항을 줄인다.
+  criteria:
+  - 바퀴 내구성
+  - 본체 무게
+  - 수납 용량
+  source: https://en.wikipedia.org/wiki/Rolling_resistance
+  grade: A
+- 'no': 98
+  item: 수면용 귀마개
+  fact: 폼 귀마개는 압축된 뒤 팽창해 귓속 틈을 채운다.
+  criteria:
+  - 소음 감소 성능
+  - 크기
+  - 복원 속도
+  source: https://en.wikipedia.org/wiki/Earplug
+  grade: A
+- 'no': 99
+  item: 화재감지기
+  fact: 광전식 감지기는 연기 입자가 빛을 산란시키는 현상을 이용한다.
+  criteria:
+  - 안전 인증
+  - 감지 방식
+  - 배터리 수명
+  source: https://en.wikipedia.org/wiki/Smoke_detector
+  grade: A
+- 'no': 100
+  item: 가정용 소화기
+  fact: 이산화탄소 소화기는 산소 농도를 낮춰 불을 끈다.
+  criteria:
+  - 적응 화재 종류
+  - 안전 인증
+  - 약제 용량
+  source: https://www.britannica.com/technology/fire-extinguisher
+  grade: A
+  note: 국내 가정용은 대부분 분말·강화액 소화기. 주제를 "소화기 종류별 원리"로 바꿔 쓸 것
