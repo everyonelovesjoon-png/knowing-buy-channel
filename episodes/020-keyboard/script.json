@@ -34,7 +34,8 @@
       "narration": [
         "빨강은 걸림 없이 부드럽고,",
         "갈색은 살짝 걸림, 파랑은 딸깍 소리예요."
-      ]
+      ],
+      "image_prompt_b": "Fingers pressing keys on a mechanical keyboard, macro with motion, soft light"
     },
     {
       "big": "사무실이면 소리부터",
@@ -42,7 +43,8 @@
       "narration": [
         "청축은 소리가 커서, 조용한 곳이면 적축이나 저소음축,",
         "딸깍 손맛을 원하면 청축이 맞아요."
-      ]
+      ],
+      "image_prompt_b": "A quiet library-like office desk with a low-profile keyboard, calm atmosphere"
     },
     {
       "big": "기준 통과 제품은?",
@@ -50,7 +52,8 @@
       "narration": [
         "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
         "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-      ]
+      ],
+      "image_prompt_b": "Close-up of keycaps being pulled off revealing colored switches, no letters"
     }
   ],
   "products": [],

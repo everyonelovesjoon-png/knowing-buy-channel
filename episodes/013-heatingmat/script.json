@@ -34,7 +34,8 @@
       "narration": [
         "전기장판은 열선이 직접 데우고,",
         "온수매트는 데운 물이 관을 돌아요."
-      ]
+      ],
+      "image_prompt_b": "Close-up of thin water tubes inside a heated mattress pad with warm water flowing, cutaway illustration"
     },
     {
       "big": "고를 땐 이 3가지",
@@ -42,7 +43,8 @@
       "narration": [
         "어느 쪽이든 온도 조절과 타이머,",
         "자동 꺼짐, KC 인증을 보세요."
-      ]
+      ],
+      "image_prompt_b": "Hand pressing a timer button on an unbranded heating mat controller at night, soft glow"
     },
     {
       "big": "기준 통과 제품은?",
@@ -50,7 +52,8 @@
       "narration": [
         "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
         "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-      ]
+      ],
+      "image_prompt_b": "A cat curled up on a warm heated blanket, cozy night"
     }
   ],
   "products": [],

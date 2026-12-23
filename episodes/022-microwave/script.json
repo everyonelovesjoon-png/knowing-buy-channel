@@ -34,7 +34,8 @@
       "narration": [
         "전자레인지 속 전기장은 1초에 약 25억 번 진동해요.",
         "물 분자가 그 흔들림을 따라가며 열이 나요."
-      ]
+      ],
+      "image_prompt_b": "Steam rising from a bowl of soup inside a microwave, warm interior light"
     },
     {
       "big": "용기 표시 확인",
@@ -42,7 +43,8 @@
       "narration": [
         "그래서 용기는 전자레인지 사용 가능,",
         "내열 재질인지 꼭 보세요."
-      ]
+      ],
+      "image_prompt_b": "Hand checking the bottom of a glass container for a microwave-safe symbol shape, no text"
     },
     {
       "big": "기준 통과 제품은?",
@@ -50,7 +52,8 @@
       "narration": [
         "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
         "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-      ]
+      ],
+      "image_prompt_b": "Glass container with a vented lid steaming gently on a table, close-up"
     }
   ],
   "products": [],

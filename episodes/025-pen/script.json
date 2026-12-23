@@ -34,7 +34,8 @@
       "narration": [
         "기존 유성 잉크는 끈적해서 뻑뻑하고,",
         "저점도·중성 잉크는 묽어 잘 굴러요."
-      ]
+      ],
+      "image_prompt_b": "Pen tip gliding smoothly on paper leaving a crisp ink line, macro"
     },
     {
       "big": "고를 땐 이 3가지",
@@ -42,7 +43,8 @@
       "narration": [
         "잉크 종류, 볼 굵기,",
         "리필 가능한지 보세요."
-      ]
+      ],
+      "image_prompt_b": "Hand clicking an unbranded retractable pen and replacing its refill, close-up"
     },
     {
       "big": "기준 통과 제품은?",
@@ -50,7 +52,8 @@
       "narration": [
         "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
         "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-      ]
+      ],
+      "image_prompt_b": "Hand writing smoothly in a planner on a desk, warm light, no readable text"
     }
   ],
   "products": [],

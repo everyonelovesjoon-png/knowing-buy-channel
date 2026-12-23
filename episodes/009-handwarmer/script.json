@@ -34,7 +34,8 @@
       "narration": [
         "봉지를 뜯으면 철가루가 산소와 수분을 만나 열이 나요.",
         "소금은 반응을 빠르게 하고, 활성탄은 열을 고르게 퍼뜨려요."
-      ]
+      ],
+      "image_prompt_b": "Cutaway of a hand warmer pouch showing tiny salt crystals and black activated carbon granules mixed with iron powder, gentle warm glow spreading evenly"
     },
     {
       "big": "고를 땐 이 3가지",
@@ -42,7 +43,8 @@
       "narration": [
         "지속 시간, 쓰는 곳에 맞는 크기,",
         "그리고 안전 표시를 확인하세요."
-      ]
+      ],
+      "image_prompt_b": "Close-up of the back of an unbranded hand warmer pouch with a small blank safety label area and a timer icon shape, no readable text"
     },
     {
       "big": "기준 통과 제품은?",
@@ -50,7 +52,8 @@
       "narration": [
         "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
         "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-      ]
+      ],
+      "image_prompt_b": "Two hands cupping a warm unbranded hand warmer outdoors at dusk, snow falling softly"
     }
   ],
   "products": [],

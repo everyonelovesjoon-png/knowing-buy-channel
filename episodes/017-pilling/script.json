@@ -34,7 +34,8 @@
       "narration": [
         "문질리면 짧은 섬유가 빠져나와 엉키고,",
         "질긴 섬유가 그 뭉치를 붙잡아요."
-      ]
+      ],
+      "image_prompt_b": "Macro of tiny fuzz balls on a knit sweater sleeve, soft light"
     },
     {
       "big": "뒤집어 빨고 잘라내기",
@@ -42,7 +43,8 @@
       "narration": [
         "뒤집어 세탁망에 빨고,",
         "생긴 보풀은 제거기로 잘라 내세요."
-      ]
+      ],
+      "image_prompt_b": "Hand gliding an unbranded electric fabric shaver over a sweater, fuzz lifting away"
     },
     {
       "big": "기준 통과 제품은?",
@@ -50,7 +52,8 @@
       "narration": [
         "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
         "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-      ]
+      ],
+      "image_prompt_b": "Close-up of a smooth clean knit sweater surface after pilling removal"
     }
   ],
   "products": [],

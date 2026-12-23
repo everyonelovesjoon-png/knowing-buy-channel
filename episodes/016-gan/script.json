@@ -34,7 +34,8 @@
       "narration": [
         "실리콘 대신 질화갈륨 칩을 써서,",
         "열이 덜 나고 부품이 작아졌어요."
-      ]
+      ],
+      "image_prompt_b": "Side-by-side size comparison of a bulky old power brick and a tiny new compact charger on a desk"
     },
     {
       "big": "고를 땐 이 3가지",
@@ -42,7 +43,8 @@
       "narration": [
         "GaN 표기, 내 기기에 맞는 출력,",
         "포트 개수를 보세요."
-      ]
+      ],
+      "image_prompt_b": "Hand plugging a USB-C cable into a compact unbranded multi-port charger, close-up"
     },
     {
       "big": "기준 통과 제품은?",
@@ -50,7 +52,8 @@
       "narration": [
         "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
         "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-      ]
+      ],
+      "image_prompt_b": "Compact unbranded charger in a travel pouch with cables, neat flat lay"
     }
   ],
   "products": [],

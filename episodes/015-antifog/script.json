@@ -34,7 +34,8 @@
       "narration": [
         "차가운 렌즈에 수증기가 작은 물방울로 맺혀서,",
         "빛을 흩뜨리기 때문이에요."
-      ]
+      ],
+      "image_prompt_b": "Person stepping from cold street into a warm cafe with fogged glasses, side view"
     },
     {
       "big": "물방울을 얇은 막으로",
@@ -42,7 +43,8 @@
       "narration": [
         "김서림 방지제는 물방울을 얇은 막으로 펴서",
         "투명하게 만들어요."
-      ]
+      ],
+      "image_prompt_b": "Spray mist applied to a clear eyeglass lens, close-up, droplets spreading into a thin film"
     },
     {
       "big": "기준 통과 제품은?",
@@ -50,7 +52,8 @@
       "narration": [
         "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
         "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-      ]
+      ],
+      "image_prompt_b": "Hand putting on clear unfogged eyeglasses outdoors in winter breath, close-up"
     }
   ],
   "products": [],

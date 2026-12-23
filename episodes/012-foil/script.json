@@ -34,7 +34,8 @@
       "narration": [
         "마지막에 두 장을 겹쳐 눌러서,",
         "롤러에 닿은 면만 반짝여요."
-      ]
+      ],
+      "image_prompt_b": "A sheet of aluminum foil held up showing one shiny side and one matte side, side-by-side halves"
     },
     {
       "big": "고를 땐 이 3가지",
@@ -42,7 +43,8 @@
       "narration": [
         "면보다 두께와 폭, 오븐 사용 가능 표기가 중요해요.",
         "단, 논스틱 호일은 무광 면이 음식 쪽이에요."
-      ]
+      ],
+      "image_prompt_b": "Hand tearing aluminum foil from a roll on a kitchen counter, close-up, warm light"
     },
     {
       "big": "기준 통과 제품은?",
@@ -50,7 +52,8 @@
       "narration": [
         "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
         "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-      ]
+      ],
+      "image_prompt_b": "Leftovers neatly wrapped in aluminum foil on a plate, soft kitchen light"
     }
   ],
   "products": [],

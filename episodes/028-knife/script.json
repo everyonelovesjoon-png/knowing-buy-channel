@@ -34,7 +34,8 @@
       "narration": [
         "아주 얇은 날 끝이 쓰면서 휘고 닳거든요.",
         "강철의 경도와 날 각도가 버티는 힘을 갈라요."
-      ]
+      ],
+      "image_prompt_b": "Knife edge angle comparison: a thin acute edge and a thicker sturdy edge, diagram style"
     },
     {
       "big": "고를 땐 이 3가지",
@@ -42,7 +43,8 @@
       "narration": [
         "강재와 경도 표기, 손에 맞는 길이,",
         "손잡이를 보세요."
-      ]
+      ],
+      "image_prompt_b": "Hand holding an unbranded chef knife showing the handle grip, close-up"
     },
     {
       "big": "기준 통과 제품은?",
@@ -50,7 +52,8 @@
       "narration": [
         "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
         "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-      ]
+      ],
+      "image_prompt_b": "Knife being honed on a ceramic rod, sparks-free calm close-up"
     }
   ],
   "products": [],

@@ -34,7 +34,8 @@
       "narration": [
         "얇은 필름의 정전기와 밀착력 덕분인데,",
         "재질이 잘 붙는 정도를 갈라요."
-      ]
+      ],
+      "image_prompt_b": "Two clear films side by side: one clinging tightly to a bowl, one loosely sagging, comparison"
     },
     {
       "big": "고를 땐 이 3가지",
@@ -42,7 +43,8 @@
       "narration": [
         "재질 표기, 전자레인지 사용 가능 여부,",
         "쓰기 좋은 폭을 보세요."
-      ]
+      ],
+      "image_prompt_b": "Hand stretching clear wrap over a bowl of salad, close-up, kitchen light"
     },
     {
       "big": "기준 통과 제품은?",
@@ -50,7 +52,8 @@
       "narration": [
         "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
         "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-      ]
+      ],
+      "image_prompt_b": "Clear wrap roll being cut with its built-in cutter edge, close-up"
     }
   ],
   "products": [],

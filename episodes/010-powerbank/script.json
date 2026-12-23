@@ -34,7 +34,8 @@
       "narration": [
         "같은 mAh라도 전압에 따라 에너지가 달라요.",
         "그래서 Wh로 비교해야 정확해요."
-      ]
+      ],
+      "image_prompt_b": "Balance scale weighing two unbranded batteries, one side with glowing energy blocks stacked higher, clean diagram style"
     },
     {
       "big": "기내는 100Wh 이하",
@@ -42,7 +43,8 @@
       "narration": [
         "비행기도 Wh로 보고, 보통 100Wh 이하만 기내에 들고 타요.",
         "충전 출력 W도 같이 보세요."
-      ]
+      ],
+      "image_prompt_b": "An unbranded USB-C power bank fast-charging a phone, glowing cable showing flow of power"
     },
     {
       "big": "기준 통과 제품은?",
@@ -50,7 +52,8 @@
       "narration": [
         "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
         "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-      ]
+      ],
+      "image_prompt_b": "Hand slipping an unbranded slim power bank into a backpack pocket, travel mood"
     }
   ],
   "products": [],

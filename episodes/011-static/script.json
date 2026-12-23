@@ -34,7 +34,8 @@
       "narration": [
         "습한 공기는 쌓인 전기를 조금씩 흘려보내요.",
         "겨울엔 공기가 말라서 몸에 쌓이죠."
-      ]
+      ],
+      "image_prompt_b": "A person in a wool sweater touching a metal door handle with a tiny blue spark, dry winter indoor air"
     },
     {
       "big": "고를 땐 이 3가지",
@@ -42,7 +43,8 @@
       "narration": [
         "정전기 방지 성분, 옷·머리 겸용,",
         "들고 다닐 크기인지 보세요."
-      ]
+      ],
+      "image_prompt_b": "Small unbranded travel-size spray bottle held in hand next to a coat, close-up"
     },
     {
       "big": "기준 통과 제품은?",
@@ -50,7 +52,8 @@
       "narration": [
         "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
         "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-      ]
+      ],
+      "image_prompt_b": "A humidifier gently misting in a cozy winter living room, soft light"
     }
   ],
   "products": [],

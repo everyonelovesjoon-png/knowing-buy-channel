@@ -34,7 +34,8 @@
       "narration": [
         "폰 화면은 손가락이 닿을 때 생기는 전기적 변화를 감지해요.",
         "보통 장갑을 끼면 그 변화가 너무 작아지죠."
-      ]
+      ],
+      "image_prompt_b": "Bare fingertip near a phone screen with a soft glowing field between them, minimal illustration"
     },
     {
       "big": "손끝에 전도성 실",
@@ -42,7 +43,8 @@
       "narration": [
         "터치 장갑은 손끝에 전도성 실을 넣어서,",
         "화면이 손가락 터치를 감지하게 해요."
-      ]
+      ],
+      "image_prompt_b": "Gloved fingertip swiping on a phone screen successfully outdoors in winter, close-up"
     },
     {
       "big": "기준 통과 제품은?",
@@ -50,7 +52,8 @@
       "narration": [
         "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
         "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-      ]
+      ],
+      "image_prompt_b": "Person texting with knit gloves on a snowy street, close-up of hands"
     }
   ],
   "products": [],

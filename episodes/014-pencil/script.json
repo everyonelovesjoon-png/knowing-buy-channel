@@ -34,7 +34,8 @@
       "narration": [
         "연필심은 흑연과 점토를 섞어 굽는데,",
         "점토가 많을수록 딱딱한 H예요."
-      ]
+      ],
+      "image_prompt_b": "Two pencil tips drawing on paper: one pale grey hard line, one rich dark soft line, macro"
     },
     {
       "big": "B일수록 진하고 무름",
@@ -42,7 +43,8 @@
       "narration": [
         "흑연이 많은 B는 진하고 부드럽죠.",
         "글씨는 HB, 그림은 4B가 무난해요."
-      ]
+      ],
+      "image_prompt_b": "Child's hand writing with a wooden pencil in a notebook, warm desk lamp"
     },
     {
       "big": "기준 통과 제품은?",
@@ -50,7 +52,8 @@
       "narration": [
         "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
         "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-      ]
+      ],
+      "image_prompt_b": "An artist's sketchbook with soft shading drawn in graphite pencil, no letters"
     }
   ],
   "products": [],

@@ -34,7 +34,8 @@
       "narration": [
         "바람이 안쪽에 갇혀 밀어 올리기 때문이에요.",
         "이중 캐노피는 틈으로 바람을 빼죠."
-      ]
+      ],
+      "image_prompt_b": "Two umbrellas in strong wind: a single canopy flipping inside out and a vented double canopy staying stable"
     },
     {
       "big": "휘어도 버티는 살",
@@ -42,7 +43,8 @@
       "narration": [
         "유리섬유 살은 휘어도 다시 돌아오고,",
         "살이 많을수록 힘이 나뉘어요."
-      ]
+      ],
+      "image_prompt_b": "Close-up of many umbrella ribs fanning out from the center, studio light"
     },
     {
       "big": "기준 통과 제품은?",
@@ -50,7 +52,8 @@
       "narration": [
         "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
         "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
-      ]
+      ],
+      "image_prompt_b": "Person walking calmly with an open umbrella in windy rain, city lights"
     }
   ],
   "products": [],

@@ -23,7 +23,8 @@ GAP = 0.2
 def background(scene, work, i):
     """1080x1920 배경: 일러스트를 위쪽에 꽉 채우고 아래는 단색으로 이어 붙임."""
     canvas = Image.new("RGB", (W, H), style.BG)
-    src = work / f"img{i:02d}.png"
+    tag = i if isinstance(i, str) else f"{i:02d}"
+    src = work / f"img{tag}.png"
     if images.available() and scene.get("image_prompt"):
         images.generate(scene["image_prompt"], src)
     if src.exists():
@@ -32,7 +33,7 @@ def background(scene, work, i):
         nw = round(im.width * H / im.height)
         im = im.resize((nw, H)).crop(((nw - W) // 2, 0, (nw - W) // 2 + W, H))
         canvas.paste(im, (0, 0))
-    out = work / f"bg{i:02d}.png"
+    out = work / f"bg{tag}.png"
     canvas.save(out)
     return out
 
@@ -137,9 +138,19 @@ def render(ep: Path):
                        sc.get("hook"), sc.get("hl")).save(lp)
             layers.append(lp)
             audios.append(a)
-        clip = work / f"c{i:02d}.mp4"
-        t += scene_clip(bg, layers, audios, clip)
-        clips.append(clip)
+        # 장면 보조 이미지(img0Nb.png)가 있으면 둘째 문장부터 배경을 바꿔 화면 전환을 늘림
+        bsrc = work / f"img{i:02d}b.png"
+        if bsrc.exists() and len(layers) > 1:
+            bg_b = background({}, work, f"{i:02d}b")
+            for part, (bgx, ls, aus) in enumerate([(bg, layers[:1], audios[:1]),
+                                                     (bg_b, layers[1:], audios[1:])]):
+                clip = work / f"c{i:02d}_{part}.mp4"
+                t += scene_clip(bgx, ls, aus, clip)
+                clips.append(clip)
+        else:
+            clip = work / f"c{i:02d}.mp4"
+            t += scene_clip(bg, layers, audios, clip)
+            clips.append(clip)
     make_cover(ep, data)
     out = ep / "short.mp4"
     concat(clips, out)
