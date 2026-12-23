@@ -29,19 +29,19 @@
       "image_style": "photo"
     },
     {
-      "big": "화면은 전기를 느낌",
+      "big": "화면은 전기 변화를 감지",
       "image_prompt": "Illustration of a fingertip touching a phone glass with a tiny electric field connection, and a wool glove blocking it",
       "narration": [
-        "폰 화면은 손가락의 미세한 전기를 느껴요.",
-        "보통 장갑은 그걸 막죠."
+        "폰 화면은 손가락이 닿을 때 생기는 전기적 변화를 감지해요.",
+        "보통 장갑을 끼면 그 변화가 너무 작아지죠."
       ]
     },
     {
       "big": "손끝에 전도성 실",
       "image_prompt": "Macro of a knit glove fingertip woven with fine silver conductive thread",
       "narration": [
-        "터치 장갑은 손끝에 전도성 실을 넣어서",
-        "전기를 그대로 전해요."
+        "터치 장갑은 손끝에 전도성 실을 넣어서,",
+        "화면이 손가락 터치를 감지하게 해요."
       ]
     },
     {

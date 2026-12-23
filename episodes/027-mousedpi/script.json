@@ -29,19 +29,19 @@
       "image_style": "photo"
     },
     {
-      "big": "1인치당 커서 이동",
+      "big": "1인치당 센서 카운트",
       "image_prompt": "Illustration of a mouse moving one inch while a cursor travels different distances on a screen, clean diagram without text",
       "narration": [
-        "DPI는 1인치 움직일 때 커서가 가는 거리예요.",
-        "정확도가 아니라 속도죠."
+        "DPI는 마우스를 1인치 움직일 때 센서가 세는 움직임 수예요.",
+        "정확도가 아니라 민감도에 가깝죠."
       ]
     },
     {
       "big": "맞는 값으로 조절",
       "image_prompt": "An unbranded mouse with a small DPI button, hand adjusting it at an office desk",
       "narration": [
-        "너무 높으면 오히려 흔들려요.",
-        "조절 버튼이 있는지가 더 중요해요."
+        "너무 높으면 작은 손떨림에도 커서가 크게 움직여요.",
+        "내게 맞게 조절되는지가 더 중요해요."
       ]
     },
     {

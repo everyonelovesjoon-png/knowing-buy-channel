@@ -32,15 +32,15 @@
       "big": "진짜 용량은 Wh",
       "image_prompt": "Two unbranded battery cells of the same size glowing with different energy levels, clean scientific illustration, no text",
       "narration": [
-        "mAh는 전압에 따라 달라지고,",
-        "실제 에너지는 Wh가 정확해요."
+        "같은 mAh라도 전압에 따라 에너지가 달라요.",
+        "그래서 Wh로 비교해야 정확해요."
       ]
     },
     {
-      "big": "비행기는 100Wh",
+      "big": "기내는 100Wh 이하",
       "image_prompt": "An unbranded power bank placed in a clear tray at airport security, carry-on bag beside it",
       "narration": [
-        "비행기도 Wh로 보고, 보통 100Wh까지예요.",
+        "비행기도 Wh로 보고, 보통 100Wh 이하만 기내에 들고 타요.",
         "충전 출력 W도 같이 보세요."
       ]
     },

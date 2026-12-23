@@ -29,11 +29,11 @@
       "image_style": "photo"
     },
     {
-      "big": "철가루+산소=열",
+      "big": "철+산소+수분=열",
       "image_prompt": "Macro cutaway of a hand warmer pouch: dark iron powder grains meeting air and slowly turning rusty orange, releasing warm glow",
       "narration": [
-        "봉지를 뜯으면 철가루가 산소를 만나고,",
-        "소금과 활성탄이 그 반응을 빠르게 해요."
+        "봉지를 뜯으면 철가루가 산소와 수분을 만나 열이 나요.",
+        "소금은 반응을 빠르게 하고, 활성탄은 열을 고르게 퍼뜨려요."
       ]
     },
     {
