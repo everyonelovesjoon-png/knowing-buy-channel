@@ -1,0 +1,67 @@
+{
+  "id": "010-powerbank",
+  "title": "보조배터리, mAh보다 중요한 숫자 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "보조배터리",
+    "mAh",
+    "Wh",
+    "비행기"
+  ],
+  "criteria": [
+    "Wh(와트시) 표기 확인",
+    "100Wh 이하(기내 반입)",
+    "충전 출력(W) 확인"
+  ],
+  "product_keyword": "보조배터리 고속충전",
+  "scenes": [
+    {
+      "big": "mAh만 보면 손해",
+      "image_prompt": "A hand holding an unbranded power bank next to a boarding pass at an airport gate, close-up",
+      "narration": [
+        "보조배터리, mAh만 보고 사면 헷갈려요."
+      ],
+      "hook": [
+        "보조배터리",
+        "mAh의 함정"
+      ],
+      "hl": "함정",
+      "image_style": "photo"
+    },
+    {
+      "big": "진짜 용량은 Wh",
+      "image_prompt": "Two unbranded battery cells of the same size glowing with different energy levels, clean scientific illustration, no text",
+      "narration": [
+        "mAh는 전압에 따라 달라지고,",
+        "실제 에너지는 Wh가 정확해요."
+      ]
+    },
+    {
+      "big": "비행기는 100Wh",
+      "image_prompt": "An unbranded power bank placed in a clear tray at airport security, carry-on bag beside it",
+      "narration": [
+        "비행기도 Wh로 보고, 보통 100Wh까지예요.",
+        "충전 출력 W도 같이 보세요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "An unbranded slim power bank charging a phone on a cafe table, warm daylight",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "Wh = mAh × V / 1000, 항공 기내 반입 100Wh 기준",
+      "url": "https://www.anker.com/uk/blogs/power-banks/mah-to-wh"
+    },
+    {
+      "claim": "항공사 규정은 Wh 기준, 100Wh 이하 기내 반입",
+      "url": "https://www.techradar.com/phones/phone-accessories/how-to-travel-safely-with-a-portable-power-bank"
+    }
+  ]
+}

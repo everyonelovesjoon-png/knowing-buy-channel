@@ -1,0 +1,67 @@
+{
+  "id": "016-gan",
+  "title": "충전기가 작아진 진짜 이유 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "충전기",
+    "GaN",
+    "고속충전",
+    "생활과학"
+  ],
+  "criteria": [
+    "GaN(질화갈륨) 표기",
+    "필요한 출력(W)",
+    "포트 수"
+  ],
+  "product_keyword": "GaN 충전기",
+  "scenes": [
+    {
+      "big": "충전기가 작아졌다",
+      "image_prompt": "A hand holding a tiny unbranded white charger next to an old bulky laptop power brick, close-up",
+      "narration": [
+        "충전기가 갑자기 작아진 이유, 아세요?"
+      ],
+      "hook": [
+        "충전기가 작아진",
+        "진짜 이유"
+      ],
+      "hl": "진짜 이유",
+      "image_style": "photo"
+    },
+    {
+      "big": "실리콘 대신 GaN",
+      "image_prompt": "Cutaway of a compact charger with a glowing small chip made of a new crystal material, less heat haze than an old silicon chip beside it",
+      "narration": [
+        "실리콘 대신 질화갈륨 칩을 써서,",
+        "열이 덜 나고 부품이 작아졌어요."
+      ]
+    },
+    {
+      "big": "고를 땐 이 3가지",
+      "image_prompt": "Several unbranded compact chargers with different numbers of USB-C ports on a desk",
+      "narration": [
+        "GaN 표기, 내 기기에 맞는 출력,",
+        "포트 개수를 보세요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "A minimalist desk with laptop and phone charging from one small unbranded charger, daylight",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "GaN은 실리콘보다 효율이 높아 열이 적고 부품을 작게 만들 수 있음",
+      "url": "https://www.howtogeek.com/509209/what-is-a-gan-charger-and-why-will-you-want-one/"
+    },
+    {
+      "claim": "GaN 충전기가 작은 이유",
+      "url": "https://www.bgr.com/2338448/what-makes-gan-chargers-so-much-smaller-older-power-adapters/"
+    }
+  ]
+}

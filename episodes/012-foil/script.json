@@ -1,0 +1,67 @@
+{
+  "id": "012-foil",
+  "title": "호일 반짝이는 면, 아무 상관 없다 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "알루미늄호일",
+    "주방",
+    "요리",
+    "생활과학"
+  ],
+  "criteria": [
+    "용도에 맞는 두께",
+    "오븐·에어프라이어 사용 가능 표기",
+    "넉넉한 폭"
+  ],
+  "product_keyword": "알루미늄 호일",
+  "scenes": [
+    {
+      "big": "어느 면이 위?",
+      "image_prompt": "Hands tearing a sheet of plain aluminum foil from a roll over a baking tray, kitchen close-up",
+      "narration": [
+        "호일 반짝이는 면, 위로 해야 할까요?"
+      ],
+      "hook": [
+        "호일 반짝이는 면",
+        "아무 상관 없다"
+      ],
+      "hl": "상관 없다",
+      "image_style": "photo"
+    },
+    {
+      "big": "롤러 자국일 뿐",
+      "image_prompt": "Two thin metal sheets passing together between giant steel rollers: outer side polished shiny, inner side matte, industrial cutaway",
+      "narration": [
+        "마지막에 두 장을 겹쳐 눌러서,",
+        "롤러에 닿은 면만 반짝여요."
+      ]
+    },
+    {
+      "big": "고를 땐 이 3가지",
+      "image_prompt": "Rolls of plain aluminum foil of different widths on a kitchen counter next to an air fryer basket",
+      "narration": [
+        "면보다 두께와 폭,",
+        "오븐 사용 가능 표기가 중요해요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "Roasted vegetables on a foil-lined tray in warm kitchen light, minimal",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "마지막 압연 때 두 장을 겹쳐서, 롤러에 닿은 면만 반짝임. 조리 차이는 거의 없음",
+      "url": "https://www.thekitchn.com/why-aluminum-foil-is-shiny-on-one-side-247053"
+    },
+    {
+      "claim": "제조사 레이놀즈: 어느 면을 써도 됨(논스틱 제외)",
+      "url": "https://www.americastestkitchen.com/how-tos/6190-using-aluminum-foil-shiny-side-up-or-down"
+    }
+  ]
+}

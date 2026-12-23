@@ -1,0 +1,67 @@
+{
+  "id": "025-pen",
+  "title": "볼펜이 부드러워진 비밀 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "볼펜",
+    "중성펜",
+    "저점도",
+    "문구"
+  ],
+  "criteria": [
+    "잉크 종류(유성·중성·저점도)",
+    "볼 굵기(mm)",
+    "리필 가능"
+  ],
+  "product_keyword": "저점도 볼펜",
+  "scenes": [
+    {
+      "big": "이 볼펜 왜 부드럽지?",
+      "image_prompt": "A hand writing smoothly on paper with an unbranded ballpoint pen, close-up",
+      "narration": [
+        "어떤 볼펜은 유난히 부드럽죠?"
+      ],
+      "hook": [
+        "부드러운 볼펜",
+        "비밀은 잉크"
+      ],
+      "hl": "잉크",
+      "image_style": "photo"
+    },
+    {
+      "big": "잉크 끈기 차이",
+      "image_prompt": "Macro cutaway of a pen tip ball rolling: thick sticky oil ink vs thinner low-viscosity ink and water-based gel ink",
+      "narration": [
+        "기존 유성 잉크는 끈적해서 뻑뻑하고,",
+        "저점도·중성 잉크는 묽어 잘 굴러요."
+      ]
+    },
+    {
+      "big": "고를 땐 이 3가지",
+      "image_prompt": "Several unbranded pens of different tip sizes with refills on a desk",
+      "narration": [
+        "잉크 종류, 볼 굵기,",
+        "리필 가능한지 보세요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "A notebook with neat handwriting and an unbranded pen, warm desk light",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "볼펜은 점도 높은 유성 잉크, 젤펜은 수성 젤 잉크로 부드러움",
+      "url": "https://www.dayspringpens.com/blogs/the-jotted-line/gel-pen-vs-ballpoint"
+    },
+    {
+      "claim": "롤러볼·젤 잉크는 저점도로 부드럽게 흐름",
+      "url": "https://en.wikipedia.org/wiki/Rollerball_pen"
+    }
+  ]
+}

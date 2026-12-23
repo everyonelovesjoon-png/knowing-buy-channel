@@ -1,0 +1,67 @@
+{
+  "id": "021-touchgloves",
+  "title": "장갑 끼면 폰이 안 되는 이유 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "터치장갑",
+    "장갑",
+    "스마트폰",
+    "겨울"
+  ],
+  "criteria": [
+    "손끝 터치 소재",
+    "보온 안감",
+    "손에 맞는 사이즈"
+  ],
+  "product_keyword": "스마트폰 터치 장갑",
+  "scenes": [
+    {
+      "big": "장갑 끼면 먹통",
+      "image_prompt": "A gloved hand tapping a smartphone screen that does not respond, snowy street, close-up",
+      "narration": [
+        "장갑 끼면 폰 화면이 안 눌리죠?"
+      ],
+      "hook": [
+        "장갑 끼면",
+        "폰이 먹통"
+      ],
+      "hl": "먹통",
+      "image_style": "photo"
+    },
+    {
+      "big": "화면은 전기를 느낌",
+      "image_prompt": "Illustration of a fingertip touching a phone glass with a tiny electric field connection, and a wool glove blocking it",
+      "narration": [
+        "폰 화면은 손가락의 미세한 전기를 느껴요.",
+        "보통 장갑은 그걸 막죠."
+      ]
+    },
+    {
+      "big": "손끝에 전도성 실",
+      "image_prompt": "Macro of a knit glove fingertip woven with fine silver conductive thread",
+      "narration": [
+        "터치 장갑은 손끝에 전도성 실을 넣어서",
+        "전기를 그대로 전해요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "Warm knit touchscreen gloves on a table next to a phone and hot drink, winter light",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "정전식 터치스크린은 손가락의 전기 전도를 감지, 일반 장갑은 절연",
+      "url": "https://www.gearpatrol.com/outdoors/smartphone-compatible-gloves-explained/"
+    },
+    {
+      "claim": "터치 장갑은 손끝에 전도성 실을 사용",
+      "url": "https://mediadevil.com/blogs/guides/how-do-touchscreen-gloves-actually-work-and-why-cheap-ones-stop-working"
+    }
+  ]
+}

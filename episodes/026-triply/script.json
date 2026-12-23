@@ -1,0 +1,67 @@
+{
+  "id": "026-triply",
+  "title": "통3중 냄비가 비싼 이유 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "냄비",
+    "통3중",
+    "스테인리스",
+    "주방"
+  ],
+  "criteria": [
+    "통3중(전체 3중) 표기",
+    "인덕션 사용 가능",
+    "손잡이·뚜껑 마감"
+  ],
+  "product_keyword": "통3중 스테인리스 냄비",
+  "scenes": [
+    {
+      "big": "통3중이 뭐길래",
+      "image_prompt": "A hand lifting the lid of a stainless steel pot with steam, kitchen close-up",
+      "narration": [
+        "냄비에 적힌 통3중, 뭐가 다를까요?"
+      ],
+      "hook": [
+        "통3중 냄비",
+        "비싼 이유"
+      ],
+      "hl": "비싼 이유",
+      "image_style": "photo"
+    },
+    {
+      "big": "가운데 알루미늄",
+      "image_prompt": "Cutaway of a pot wall showing three layers: stainless outside, aluminum core in the middle, stainless inside, heat spreading evenly",
+      "narration": [
+        "스테인리스 사이에 알루미늄을 넣어서,",
+        "열이 바닥부터 벽까지 고르게 퍼져요."
+      ]
+    },
+    {
+      "big": "바닥만 3중은 다름",
+      "image_prompt": "Two pot cutaways: one with layers only in the bottom disc, one with layers all the way up the walls",
+      "narration": [
+        "바닥만 3중이면 벽은 덜 데워져요.",
+        "전체가 통3중인지 보세요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "An unbranded stainless pot on an induction cooktop in a bright kitchen",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "클래드 냄비는 스테인리스 사이 알루미늄 코어로 열을 고르게 전달, 바닥만 덧댄 것과 전체 클래드 차이",
+      "url": "https://www.americastestkitchen.com/articles/6711-what-does-fully-clad-mean-and-why-does-it-matter"
+    },
+    {
+      "claim": "3중 구조(스테인리스-알루미늄-스테인리스) 설명",
+      "url": "https://www.all-clad.com/blog/post/3-Ply-vs-5-Ply-Stainless-Steel-Cookware-Understanding-the-Layers"
+    }
+  ]
+}

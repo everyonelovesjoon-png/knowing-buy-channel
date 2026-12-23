@@ -1,0 +1,67 @@
+{
+  "id": "023-colortemp",
+  "title": "전구 색깔, 숫자로 고른다 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "LED",
+    "전구",
+    "색온도",
+    "인테리어"
+  ],
+  "criteria": [
+    "색온도(K) 표기",
+    "방 용도에 맞는 색",
+    "밝기(루멘)"
+  ],
+  "product_keyword": "LED 전구 주광색",
+  "scenes": [
+    {
+      "big": "방 분위기 바꾸는 숫자",
+      "image_prompt": "A hand screwing a light bulb into a lamp, warm vs cool light on each half of the room, close-up",
+      "narration": [
+        "전구 살 때 이 숫자 하나면 분위기가 바뀌어요."
+      ],
+      "hook": [
+        "전구 색깔",
+        "숫자로 고른다"
+      ],
+      "hl": "숫자",
+      "image_style": "photo"
+    },
+    {
+      "big": "K가 낮을수록 노랗게",
+      "image_prompt": "Gradient of light from warm orange to cool bluish white across a row of glowing bulbs, no text",
+      "narration": [
+        "색온도 K가 낮을수록 노랗고,",
+        "높을수록 하얗고 푸르러요."
+      ]
+    },
+    {
+      "big": "방마다 다르게",
+      "image_prompt": "A cozy bedroom with warm light next to a bright study desk with cool white light, split scene",
+      "narration": [
+        "침실은 2700K 안팎,",
+        "공부방은 5000K 이상이 무난해요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "Unbranded LED bulbs on a wooden table, soft warm glow",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "색온도(K): 낮으면 따뜻한 노란빛, 높으면 차가운 흰빛",
+      "url": "https://blog.1000bulbs.com/home/what-is-kelvin"
+    },
+    {
+      "claim": "방 용도별 색온도 추천(2700K 침실, 5000K 작업)",
+      "url": "https://www.feit.com/blogs/inspire/how-to-choose-the-right-color-light-temperature-for-your-bulb-or-fixture"
+    }
+  ]
+}

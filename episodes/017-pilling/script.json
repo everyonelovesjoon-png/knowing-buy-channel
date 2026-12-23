@@ -1,0 +1,67 @@
+{
+  "id": "017-pilling",
+  "title": "니트 보풀이 생기는 이유 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "보풀",
+    "니트",
+    "세탁",
+    "겨울"
+  ],
+  "criteria": [
+    "충전식·안전 커버",
+    "칼날 높이 조절",
+    "먼지통 용량"
+  ],
+  "product_keyword": "보풀제거기",
+  "scenes": [
+    {
+      "big": "입을수록 보풀",
+      "image_prompt": "Close-up of a hand pinching small fuzzy pills on a knit sweater sleeve",
+      "narration": [
+        "니트 보풀, 왜 자꾸 생길까요?"
+      ],
+      "hook": [
+        "니트 보풀",
+        "범인은 마찰"
+      ],
+      "hl": "마찰",
+      "image_style": "photo"
+    },
+    {
+      "big": "섬유가 엉켜 뭉침",
+      "image_prompt": "Macro illustration of loose fiber ends being rubbed out of yarn and tangling into a tiny ball, strong synthetic fibers holding it on",
+      "narration": [
+        "문질리면 짧은 섬유가 빠져나와 엉키고,",
+        "질긴 섬유가 그 뭉치를 붙잡아요."
+      ]
+    },
+    {
+      "big": "뒤집어 빨고 잘라내기",
+      "image_prompt": "A knit sweater turned inside out in a laundry net beside an unbranded fabric shaver",
+      "narration": [
+        "뒤집어 세탁망에 빨고,",
+        "생긴 보풀은 제거기로 잘라 내세요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "Neatly folded knit sweaters on a wooden shelf, soft winter light",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "마찰로 빠져나온 섬유가 엉켜 보풀, 합성섬유는 보풀이 떨어지지 않고 남음",
+      "url": "https://www.rei.com/learn/expert-advice/how-to-prevent-and-fix-pilling.html"
+    },
+    {
+      "claim": "보풀 원인과 예방(뒤집어 세탁 등)",
+      "url": "https://www.sciencefriday.com/segments/sweater-bad-quality-science/"
+    }
+  ]
+}

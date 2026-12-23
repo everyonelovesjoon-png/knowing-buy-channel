@@ -1,0 +1,67 @@
+{
+  "id": "028-knife",
+  "title": "칼이 금방 무뎌지는 이유 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "식칼",
+    "주방칼",
+    "칼갈이",
+    "주방"
+  ],
+  "criteria": [
+    "강재·경도(HRC) 표기",
+    "손에 맞는 길이",
+    "손잡이 마감"
+  ],
+  "product_keyword": "식칼",
+  "scenes": [
+    {
+      "big": "칼이 금방 무뎌진다",
+      "image_prompt": "A hand slicing a tomato with a kitchen knife that squashes it, cutting board close-up",
+      "narration": [
+        "칼이 금방 무뎌지는 이유, 날 끝에 있어요."
+      ],
+      "hook": [
+        "칼이 무뎌지는",
+        "진짜 이유"
+      ],
+      "hl": "진짜 이유",
+      "image_style": "photo"
+    },
+    {
+      "big": "날 끝이 휘고 닳음",
+      "image_prompt": "Extreme macro of a knife edge: microscopic tip rolling over and wearing down after hitting a hard surface",
+      "narration": [
+        "아주 얇은 날 끝이 쓰면서 휘고 닳거든요.",
+        "강철 경도가 버티는 힘을 갈라요."
+      ]
+    },
+    {
+      "big": "고를 땐 이 3가지",
+      "image_prompt": "Unbranded kitchen knives of different sizes on a wooden board next to a honing rod",
+      "narration": [
+        "강재와 경도 표기, 손에 맞는 길이,",
+        "손잡이를 보세요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "A clean kitchen counter with an unbranded chef knife and sliced vegetables, warm light",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "칼날은 사용하면서 날 끝이 휘고(롤링) 마모되어 무뎌짐",
+      "url": "https://sharpedgeshop.com/blogs/sharpening/why-do-knives-need-sharpening"
+    },
+    {
+      "claim": "경도(HRC)가 날 유지력에 영향",
+      "url": "https://misen.com/blogs/news/knife-hardness-scale"
+    }
+  ]
+}

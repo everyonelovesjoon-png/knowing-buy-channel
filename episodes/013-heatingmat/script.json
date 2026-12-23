@@ -1,0 +1,67 @@
+{
+  "id": "013-heatingmat",
+  "title": "전기장판 vs 온수매트, 데우는 방식 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "전기장판",
+    "온수매트",
+    "겨울",
+    "난방"
+  ],
+  "criteria": [
+    "온도 조절·타이머",
+    "자동 꺼짐 기능",
+    "KC 인증 표기"
+  ],
+  "product_keyword": "온수매트",
+  "scenes": [
+    {
+      "big": "뭐가 다를까?",
+      "image_prompt": "A hand pressing on a soft heated mattress pad on a bed in a cold winter bedroom, close-up",
+      "narration": [
+        "전기장판과 온수매트, 뭐가 다를까요?"
+      ],
+      "hook": [
+        "전기장판 vs",
+        "온수매트"
+      ],
+      "hl": "온수매트",
+      "image_style": "photo"
+    },
+    {
+      "big": "열선 vs 따뜻한 물",
+      "image_prompt": "Split cutaway: left a mat with glowing electric heating wires, right a mat with warm water flowing through thin tubes from a small boiler box",
+      "narration": [
+        "전기장판은 열선이 직접 데우고,",
+        "온수매트는 데운 물이 관을 돌아요."
+      ]
+    },
+    {
+      "big": "고를 땐 이 3가지",
+      "image_prompt": "An unbranded heating mat controller with knobs beside a cozy blanket, close-up",
+      "narration": [
+        "어느 쪽이든 온도 조절과 타이머,",
+        "자동 꺼짐, KC 인증을 보세요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "A warm cozy bed with thick blanket and soft lamp light on a snowy night",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "전기장판은 내장 열선으로 발열",
+      "url": "https://en.wikipedia.org/wiki/Electric_blanket"
+    },
+    {
+      "claim": "온수매트는 보일러에서 데운 물이 매트 속 관을 순환",
+      "url": "https://www.navienoptisleep.com/blogs/navien-mate-heated-mattress-pad-news/electric-blanket-and-water-heated-mattress-pad-what-s-the-difference"
+    }
+  ]
+}

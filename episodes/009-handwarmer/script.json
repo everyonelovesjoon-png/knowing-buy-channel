@@ -1,0 +1,67 @@
+{
+  "id": "009-handwarmer",
+  "title": "핫팩이 뜨거워지는 진짜 이유 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "핫팩",
+    "손난로",
+    "겨울",
+    "생활과학"
+  ],
+  "criteria": [
+    "지속 시간 표기 확인",
+    "용도에 맞는 크기(손·붙이는 형)",
+    "KC·안전 표시 확인"
+  ],
+  "product_keyword": "핫팩 대용량",
+  "scenes": [
+    {
+      "big": "핫팩 속은 녹슨다",
+      "image_prompt": "A hand shaking an unbranded disposable hand warmer pouch outdoors in winter, frosty breath, close-up",
+      "narration": [
+        "핫팩, 사실 안에서 쇠가 녹슬면서 뜨거워져요."
+      ],
+      "hook": [
+        "핫팩이 뜨거운 건",
+        "쇠가 녹슬어서"
+      ],
+      "hl": "녹슬어서",
+      "image_style": "photo"
+    },
+    {
+      "big": "철가루+산소=열",
+      "image_prompt": "Macro cutaway of a hand warmer pouch: dark iron powder grains meeting air and slowly turning rusty orange, releasing warm glow",
+      "narration": [
+        "봉지를 뜯으면 철가루가 산소를 만나고,",
+        "소금과 활성탄이 그 반응을 빠르게 해요."
+      ]
+    },
+    {
+      "big": "고를 땐 이 3가지",
+      "image_prompt": "Several unbranded hand warmer pouches of different sizes laid on a wool scarf next to gloves",
+      "narration": [
+        "지속 시간, 쓰는 곳에 맞는 크기,",
+        "그리고 안전 표시를 확인하세요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "A cozy winter coat pocket with an unbranded hand warmer peeking out, warm light, snow outside window",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "철가루가 산소와 반응(산화)하며 열을 냄, 소금·활성탄·버미큘라이트가 반응을 도움",
+      "url": "https://science.howstuffworks.com/disposable-hand-warmers.htm"
+    },
+    {
+      "claim": "공기 노출 시 철 산화로 발열",
+      "url": "https://en.wikipedia.org/wiki/Hand_warmer"
+    }
+  ]
+}

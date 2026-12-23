@@ -1,0 +1,67 @@
+{
+  "id": "022-microwave",
+  "title": "전자레인지, 물을 흔들어 데운다 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "전자레인지",
+    "용기",
+    "주방",
+    "생활과학"
+  ],
+  "criteria": [
+    "전자레인지 사용 가능 표기",
+    "내열 재질(유리·PP)",
+    "뚜껑 증기 구멍"
+  ],
+  "product_keyword": "전자레인지 용기",
+  "scenes": [
+    {
+      "big": "어떻게 데울까?",
+      "image_prompt": "A hand placing a glass container of leftovers into a microwave oven, close-up",
+      "narration": [
+        "전자레인지는 불도 없이 어떻게 데울까요?"
+      ],
+      "hook": [
+        "전자레인지는",
+        "물을 흔든다"
+      ],
+      "hl": "흔든다",
+      "image_style": "photo"
+    },
+    {
+      "big": "1초에 24억 번",
+      "image_prompt": "Illustration of water molecules twisting back and forth in an oscillating field, rubbing and glowing warm",
+      "narration": [
+        "전자파가 1초에 24억 번 방향을 바꾸면",
+        "물 분자가 따라 돌며 열이 나요."
+      ]
+    },
+    {
+      "big": "용기 표시 확인",
+      "image_prompt": "Microwave-safe glass and plastic containers with vented lids on a counter, unbranded",
+      "narration": [
+        "그래서 용기는 전자레인지 사용 가능,",
+        "내열 재질인지 꼭 보세요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "Neatly stacked unbranded glass food containers in a bright kitchen",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "2.45GHz 전자파에 물 분자가 회전·진동하며 열 발생(유전 가열)",
+      "url": "https://www.mcgill.ca/oss/article/general/device-causes-water-molecules-flip-back-and-forth-some-245-billion-times-second-what-it"
+    },
+    {
+      "claim": "전자레인지 주파수는 물 공명 때문이 아님, 유전 가열 원리",
+      "url": "https://www.wtamu.edu/~cbaird/sq/2014/10/15/why-are-the-microwaves-in-a-microwave-oven-tuned-to-water"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "014-pencil",
+  "title": "연필 HB·4B, 글자의 비밀 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "연필",
+    "HB",
+    "4B",
+    "문구"
+  ],
+  "criteria": [
+    "용도에 맞는 진하기",
+    "잘 안 부러지는 심",
+    "깎기 쉬운 나무"
+  ],
+  "product_keyword": "연필 4B",
+  "scenes": [
+    {
+      "big": "HB·4B 뜻은?",
+      "image_prompt": "A hand holding several sharpened wooden pencils over a sketchbook, close-up",
+      "narration": [
+        "연필에 적힌 HB, 4B, 무슨 뜻일까요?"
+      ],
+      "hook": [
+        "연필 HB·4B",
+        "비밀은 점토"
+      ],
+      "hl": "점토",
+      "image_style": "photo"
+    },
+    {
+      "big": "흑연+점토 비율",
+      "image_prompt": "Cutaway of two pencil cores: one with more grey clay particles, one with more dark graphite flakes, scientific illustration",
+      "narration": [
+        "연필심은 흑연과 점토를 섞어 굽는데,",
+        "점토가 많을수록 딱딱한 H예요."
+      ]
+    },
+    {
+      "big": "B일수록 진하고 무름",
+      "image_prompt": "Pencil strokes from light grey to deep black on paper, gradient, no letters",
+      "narration": [
+        "흑연이 많은 B는 진하고 부드럽죠.",
+        "글씨는 HB, 그림은 4B가 무난해요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "A neat row of unbranded wooden pencils on a desk with an eraser, warm light",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "연필심은 흑연과 점토 혼합, 점토가 많을수록 H(단단), 흑연 많을수록 B(진함)",
+      "url": "https://www.dickblick.com/learning-resources/how-to/drawing-pencil-basics/"
+    },
+    {
+      "claim": "H·B 등급 체계와 흑연·점토 비율",
+      "url": "https://artincontext.org/hardness-of-pencils/"
+    }
+  ]
+}

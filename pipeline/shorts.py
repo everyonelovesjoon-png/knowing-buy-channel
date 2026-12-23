@@ -39,7 +39,10 @@ def background(scene, work, i):
 
 def draw_hook(d, hook, hl):
     """첫 장면·커버용 훅 제목: 흰 띠 위 굵은 2줄, 핵심 단어만 강조색."""
-    fb = font(108)
+    size = 108
+    while size > 72 and max(d.textlength(l, font=font(size)) for l in hook) > W - 80:
+        size -= 4
+    fb = font(size)
     top = 150
     d.rectangle([0, top - 30, W, top + len(hook) * 140 + 20], fill=(255, 255, 255, 245))
     for k, ln in enumerate(hook):

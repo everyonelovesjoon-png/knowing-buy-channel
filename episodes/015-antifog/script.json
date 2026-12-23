@@ -1,0 +1,67 @@
+{
+  "id": "015-antifog",
+  "title": "안경 김서림, 막는 원리 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "안경",
+    "김서림",
+    "겨울",
+    "생활과학"
+  ],
+  "criteria": [
+    "안경 렌즈 사용 가능 표기",
+    "코팅 렌즈 호환",
+    "휴대 크기"
+  ],
+  "product_keyword": "안경 김서림 방지",
+  "scenes": [
+    {
+      "big": "들어가자마자 뿌옇게",
+      "image_prompt": "Fogged-up eyeglasses on a person stepping into a warm cafe from the cold, close-up of glasses only",
+      "narration": [
+        "추운 데서 들어오면 안경이 뿌옇죠."
+      ],
+      "hook": [
+        "안경 김서림",
+        "막는 원리"
+      ],
+      "hl": "원리",
+      "image_style": "photo"
+    },
+    {
+      "big": "작은 물방울이 빛을 흩음",
+      "image_prompt": "Macro of a cold lens surface covered with countless tiny water droplets scattering light, beside a smooth flat water film that stays clear",
+      "narration": [
+        "차가운 렌즈에 수증기가 작은 물방울로 맺혀서,",
+        "빛을 흩뜨리기 때문이에요."
+      ]
+    },
+    {
+      "big": "물방울을 얇은 막으로",
+      "image_prompt": "Clear lens wiped with a cloth, water spreading into a thin transparent film instead of droplets",
+      "narration": [
+        "김서림 방지제는 물방울을 얇은 막으로 펴서",
+        "투명하게 만들어요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "Clean eyeglasses on a cafe table by a window with winter light, unbranded small bottle",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "따뜻하고 습한 공기가 차가운 렌즈에서 응결해 작은 물방울이 빛을 산란",
+      "url": "https://www.1800contacts.com/eyesociety/why-do-glasses-fog-up"
+    },
+    {
+      "claim": "김서림 방지제는 계면활성제로 물방울을 얇은 막으로 펴줌",
+      "url": "https://www.mcgill.ca/oss/article/technology-you-asked/how-do-anti-fog-sprays-glasses-work"
+    }
+  ]
+}

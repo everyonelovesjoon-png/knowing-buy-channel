@@ -1,0 +1,67 @@
+{
+  "id": "019-umbrella",
+  "title": "우산이 바람에 뒤집히는 이유 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "우산",
+    "장우산",
+    "방풍",
+    "생활과학"
+  ],
+  "criteria": [
+    "바람 빠지는 이중 캐노피",
+    "유리섬유 우산살",
+    "살 개수"
+  ],
+  "product_keyword": "방풍 우산",
+  "scenes": [
+    {
+      "big": "바람에 휙",
+      "image_prompt": "A cheap umbrella flipping inside out in strong wind on a rainy street, close-up",
+      "narration": [
+        "우산, 바람 한 번에 휙 뒤집히죠."
+      ],
+      "hook": [
+        "우산 뒤집힘",
+        "막는 구조"
+      ],
+      "hl": "구조",
+      "image_style": "photo"
+    },
+    {
+      "big": "안쪽 압력이 밀어 올림",
+      "image_prompt": "Cutaway illustration: wind pushing up under an umbrella canopy with arrows, and a double vented canopy letting air escape through the gap",
+      "narration": [
+        "바람이 안쪽에 갇혀 밀어 올리기 때문이에요.",
+        "이중 캐노피는 틈으로 바람을 빼죠."
+      ]
+    },
+    {
+      "big": "휘어도 버티는 살",
+      "image_prompt": "Flexible fiberglass umbrella ribs bending and springing back, studio shot",
+      "narration": [
+        "유리섬유 살은 휘어도 다시 돌아오고,",
+        "살이 많을수록 힘이 나뉘어요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "An unbranded sturdy umbrella open on a rainy city sidewalk, calm, reflections",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "이중(벤트) 캐노피가 바람을 빼서 뒤집힘을 줄임",
+      "url": "https://gulfnews.com/best-buys/why-a-vented-umbrella-survives-wind-that-flips-others-1.500616383"
+    },
+    {
+      "claim": "우산 뒤집힘 방지 구조·유연한 살 특허",
+      "url": "https://patents.google.com/patent/US10743627"
+    }
+  ]
+}

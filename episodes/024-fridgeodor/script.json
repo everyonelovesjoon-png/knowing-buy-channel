@@ -1,0 +1,67 @@
+{
+  "id": "024-fridgeodor",
+  "title": "냉장고 베이킹소다, 효과 약하다 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "냉장고",
+    "냄새",
+    "탈취",
+    "베이킹소다"
+  ],
+  "criteria": [
+    "활성탄(숯) 성분",
+    "교체 주기 표기",
+    "냉장고 크기에 맞는 용량"
+  ],
+  "product_keyword": "냉장고 탈취제 활성탄",
+  "scenes": [
+    {
+      "big": "베이킹소다 효과?",
+      "image_prompt": "A hand placing an open box of baking soda on a refrigerator shelf, close-up",
+      "narration": [
+        "냉장고 냄새, 베이킹소다로 될까요?"
+      ],
+      "hook": [
+        "냉장고 소다",
+        "효과 약하다"
+      ],
+      "hl": "약하다",
+      "image_style": "photo"
+    },
+    {
+      "big": "표면에서만 반응",
+      "image_prompt": "Illustration of a pile of white powder absorbing odor only at its surface while a porous black charcoal piece traps smell molecules in countless tiny pores",
+      "narration": [
+        "베이킹소다는 표면에서만 일부 냄새를 잡아요.",
+        "활성탄은 수많은 구멍이 가둬요."
+      ]
+    },
+    {
+      "big": "고를 땐 이 3가지",
+      "image_prompt": "Unbranded charcoal deodorizer pouches inside a clean fridge door",
+      "narration": [
+        "활성탄 성분, 교체 주기,",
+        "냉장고 크기에 맞는 용량을 보세요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "A clean organized refrigerator interior with fresh food, bright light",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "활성탄이 베이킹소다보다 냉장고 냄새 제거에 효과적(테스트)",
+      "url": "https://www.americastestkitchen.com/articles/3236-this-hardware-store-staple-deodorizes-your-fridge-better-than-baking-soda"
+    },
+    {
+      "claim": "베이킹소다는 표면적이 작아 효과 제한, 활성탄 권장",
+      "url": "https://www.thetakeout.com/1903338/remove-fridge-smells-activated-charcoal/"
+    }
+  ]
+}

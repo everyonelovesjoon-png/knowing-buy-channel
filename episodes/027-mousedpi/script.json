@@ -1,0 +1,67 @@
+{
+  "id": "027-mousedpi",
+  "title": "마우스 DPI, 높다고 좋은 게 아니다 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "마우스",
+    "DPI",
+    "컴퓨터",
+    "게이밍"
+  ],
+  "criteria": [
+    "DPI 조절 기능",
+    "손 크기에 맞는 그립",
+    "무선 연결 방식"
+  ],
+  "product_keyword": "무선 마우스 DPI 조절",
+  "scenes": [
+    {
+      "big": "DPI 높으면 좋다?",
+      "image_prompt": "A hand on an unbranded computer mouse on a desk, cursor trail on monitor, close-up",
+      "narration": [
+        "마우스 DPI, 높으면 좋은 걸까요?"
+      ],
+      "hook": [
+        "마우스 DPI",
+        "높다고 좋다?"
+      ],
+      "hl": "좋다?",
+      "image_style": "photo"
+    },
+    {
+      "big": "1인치당 커서 이동",
+      "image_prompt": "Illustration of a mouse moving one inch while a cursor travels different distances on a screen, clean diagram without text",
+      "narration": [
+        "DPI는 1인치 움직일 때 커서가 가는 거리예요.",
+        "정확도가 아니라 속도죠."
+      ]
+    },
+    {
+      "big": "맞는 값으로 조절",
+      "image_prompt": "An unbranded mouse with a small DPI button, hand adjusting it at an office desk",
+      "narration": [
+        "너무 높으면 오히려 흔들려요.",
+        "조절 버튼이 있는지가 더 중요해요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "An unbranded wireless mouse on a clean desk with laptop, daylight",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "DPI는 1인치 이동당 커서 이동 픽셀, 높다고 더 좋은 것은 아님",
+      "url": "https://www.howtogeek.com/182702/mouse-dpi-and-polling-rates-explained-do-they-matter-for-gaming"
+    },
+    {
+      "claim": "고DPI는 마케팅 수치, 적정 값이 중요",
+      "url": "https://www.techradar.com/computing/mice/does-dpi-matter-not-as-much-as-mice-manufacturers-want-us-to-think"
+    }
+  ]
+}

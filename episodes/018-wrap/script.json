@@ -1,0 +1,67 @@
+{
+  "id": "018-wrap",
+  "title": "랩이 착 달라붙는 이유 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "랩",
+    "주방",
+    "보관",
+    "생활과학"
+  ],
+  "criteria": [
+    "재질 표기(PE·PVC) 확인",
+    "전자레인지 사용 가능 여부",
+    "용도에 맞는 폭"
+  ],
+  "product_keyword": "위생랩",
+  "scenes": [
+    {
+      "big": "랩마다 다르다",
+      "image_prompt": "Hands stretching plastic cling wrap over a bowl of leftovers in a kitchen, close-up",
+      "narration": [
+        "랩마다 달라붙는 정도가 다르죠?"
+      ],
+      "hook": [
+        "랩이 착 붙는",
+        "진짜 이유"
+      ],
+      "hl": "진짜 이유",
+      "image_style": "photo"
+    },
+    {
+      "big": "정전기와 재질 차이",
+      "image_prompt": "Macro illustration of a thin clear film clinging to a glass bowl rim with tiny static charges and smooth contact",
+      "narration": [
+        "얇은 필름의 정전기와 밀착력 덕분인데,",
+        "재질이 잘 붙는 정도를 갈라요."
+      ]
+    },
+    {
+      "big": "고를 땐 이 3가지",
+      "image_prompt": "Rolls of unbranded clear wrap of different widths beside a microwave-safe bowl",
+      "narration": [
+        "재질 표기, 전자레인지 사용 가능 여부,",
+        "쓰기 좋은 폭을 보세요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "Neatly wrapped food containers in a clean refrigerator, soft light",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "랩은 정전기와 표면 밀착으로 붙음, PVC가 더 잘 달라붙고 PE는 덜함",
+      "url": "https://www.sciencefocus.com/science/why-does-clingfilm-cling/"
+    },
+    {
+      "claim": "랩의 재질(PVC·LDPE)과 접착 원리",
+      "url": "https://en.wikipedia.org/wiki/Plastic_wrap"
+    }
+  ]
+}

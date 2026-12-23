@@ -1,0 +1,67 @@
+{
+  "id": "020-keyboard",
+  "title": "기계식 키보드 축 색깔의 뜻 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "기계식키보드",
+    "적축",
+    "갈축",
+    "청축"
+  ],
+  "criteria": [
+    "축 종류(적·갈·청) 확인",
+    "사용 환경 소음",
+    "배열·연결 방식"
+  ],
+  "product_keyword": "기계식 키보드",
+  "scenes": [
+    {
+      "big": "빨강 갈색 파랑?",
+      "image_prompt": "A close-up of mechanical keyboard switches in red, brown, and blue next to a keyboard with keycaps removed",
+      "narration": [
+        "기계식 키보드 축 색깔, 무슨 차이일까요?"
+      ],
+      "hook": [
+        "키보드 축 색깔",
+        "뜻이 있다"
+      ],
+      "hl": "뜻이 있다",
+      "image_style": "photo"
+    },
+    {
+      "big": "느낌과 소리 차이",
+      "image_prompt": "Cutaway of three key switches side by side: a smooth straight spring, one with a small bump, one with a clicking jacket, illustration",
+      "narration": [
+        "빨강은 걸림 없이 부드럽고,",
+        "갈색은 살짝 걸림, 파랑은 딸깍 소리예요."
+      ]
+    },
+    {
+      "big": "사무실이면 소리부터",
+      "image_prompt": "An unbranded mechanical keyboard on an office desk with a coworker area blurred behind",
+      "narration": [
+        "조용한 곳이면 적축·갈축,",
+        "타건감을 원하면 청축이 맞아요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "An unbranded mechanical keyboard on a tidy desk with warm lamp light",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "적축은 리니어, 갈축은 택타일, 청축은 클릭(소리)",
+      "url": "https://www.howtogeek.com/886721/mechanical-keyboard-switches-explained-types-colors-more/"
+    },
+    {
+      "claim": "스위치 색상별 특성",
+      "url": "https://www.rtings.com/keyboard/learn/mechanical-switches"
+    }
+  ]
+}

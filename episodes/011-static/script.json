@@ -1,0 +1,67 @@
+{
+  "id": "011-static",
+  "title": "겨울에만 정전기가 심한 이유 #Shorts",
+  "cta": "프로필 링크에서 제품 보기",
+  "tags": [
+    "정전기",
+    "겨울",
+    "건조",
+    "생활과학"
+  ],
+  "criteria": [
+    "정전기 방지 성분 표기",
+    "옷·머리 겸용 여부",
+    "휴대하기 좋은 용량"
+  ],
+  "product_keyword": "정전기 방지 스프레이",
+  "scenes": [
+    {
+      "big": "겨울만 따끔?",
+      "image_prompt": "A fingertip reaching toward a metal door handle with a tiny visible spark, winter coat sleeve, close-up",
+      "narration": [
+        "문고리 따끔, 왜 겨울에만 심할까요?"
+      ],
+      "hook": [
+        "겨울만 따끔?",
+        "범인은 건조함"
+      ],
+      "hl": "건조함",
+      "image_style": "photo"
+    },
+    {
+      "big": "수분이 전기를 흘려보냄",
+      "image_prompt": "Split illustration: humid air with tiny water droplets carrying sparks away from a sweater vs dry air where charges pile up on the fabric",
+      "narration": [
+        "습한 공기는 쌓인 전기를 조금씩 흘려보내요.",
+        "겨울엔 공기가 말라서 몸에 쌓이죠."
+      ]
+    },
+    {
+      "big": "고를 땐 이 3가지",
+      "image_prompt": "An unbranded spray bottle beside a wool sweater and a hairbrush on a bed",
+      "narration": [
+        "정전기 방지 성분, 옷·머리 겸용,",
+        "들고 다닐 크기인지 보세요."
+      ]
+    },
+    {
+      "big": "기준 통과 제품은?",
+      "image_prompt": "A calm winter bedroom with folded knit sweaters and an unbranded small spray bottle, warm lamp",
+      "narration": [
+        "기준을 통과한 제품은 프로필 링크에 정리해 뒀어요.",
+        "이 영상은 쿠팡 파트너스 활동으로 수익을 배분받는 광고입니다."
+      ]
+    }
+  ],
+  "products": [],
+  "sources": [
+    {
+      "claim": "습도가 높으면 공기 중 수분이 전하를 흘려보내고, 겨울 건조한 공기에서는 전하가 쌓임",
+      "url": "https://www.pa.uky.edu/sciworks/THE/heat/static.htm"
+    },
+    {
+      "claim": "겨울 정전기 증가는 낮은 습도 때문",
+      "url": "https://www.mentalfloss.com/science/why-static-worse-cold"
+    }
+  ]
+}
