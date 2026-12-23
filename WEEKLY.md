@@ -11,7 +11,7 @@ API 키 없이 돌리는 기본 경로. 매주 1회, 회사 PC가 켜져 있는 
    마우스를 치우고 zoom(scale 1, save_to_disk) 두 번 → `python3 tools/stitch_halves.py top.png bottom.png episodes/<id>/build_shorts/img0N.png`.
    글자·로고가 보이면 1회 재생성.
 4. **렌더**: `python3 -m pipeline.shorts episodes/<id>` (edge-tts, 컨테이너에서는 certifi에 프록시 CA 추가 필요). 장면별 프레임 점검.
-5. **내보내기**: `python3 -m pipeline.outbox episodes/<id> ...` → `outbox/`에 mp4·메타, 내일부터 매일 19:00 KST 예약 시각 배정. 커밋·푸시.
+5. **내보내기**: `python3 -m pipeline.outbox episodes/<id> ...` → `outbox/`에 mp4·메타, 내일부터 매일 18:00 KST 예약 시각 배정. 커밋·푸시.
 6. **승인(상준, 주 1회 10분)**: 7편 영상과 제목·공개 시각 표를 스레드에 올리고 OK를 받는다. OK 전에는 업로드하지 않는다.
 7. **업로드(크롬, 유튜브 스튜디오)**: 편마다
    - studio.youtube.com 대시보드 > '동영상 업로드' 버튼으로 업로드 창을 **먼저** 연다

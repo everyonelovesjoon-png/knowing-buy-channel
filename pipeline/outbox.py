@@ -15,7 +15,7 @@ REPO = "everyonelovesjoon-png/knowing-buy-channel"
 RAW = f"https://raw.githubusercontent.com/{REPO}/main/outbox"
 PAGES = f"https://{REPO.split('/')[0]}.github.io/{REPO.split('/')[1]}"
 KST = timezone(timedelta(hours=9))
-PUBLISH_HOUR = 19  # 매일 19:00 KST 공개
+PUBLISH_HOUR = 18  # 매일 18:00 KST 공개 (12-23 상준 결정: 퇴근 시간)
 
 
 def slots(n, start=None):
